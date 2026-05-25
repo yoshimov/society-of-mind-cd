@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:02.380 --> 00:00:18.380
+If you go around the world today, you'll find laboratories trying to make computers see just about everywhere, every big university, and maybe every big company is trying to make computer vision systems that work.
+
+00:00:18.380 --> 00:00:32.380
+And if you go into factories occasionally, you'll see a system where there's a TV camera looking at a construction platform, and the machine is recognizing that all the screws have been put in this cover and that sort of thing.
+
+00:00:32.380 --> 00:00:47.380
+But there's no place you can find a computer today in 1993 that can look around the room and say, there's a person, and there's a chair, and there's a light, and there's a telephone, and there's a shelf of books.
+
+00:00:47.380 --> 00:01:01.380
+In other words, we have no computer vision systems that can recognize the kinds of ordinary objects, dogs and cats and cars and clothing that a three or four year old can recognize.

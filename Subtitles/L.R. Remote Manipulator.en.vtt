@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:01.970 --> 00:00:31.930
+One of my hobbies is designing remote manipulators. This is a model of a possible remote manipulator, where whatever you do with one of these arms is mirrored by the other one. Each joint does the same thing. And these could be a great distance apart because you just have to have a pipe here with the right wires or else you could have electrical communications.
+
+00:00:31.970 --> 00:01:06.560
+The only thing that's special about these is that the wires don't actually connect to the joints, but they wind through the joints, through all these pulleys, and they're wired up with a sort of redundant code so that if any two of the six wires break, the arm will still work perfectly, so that it's a kind of way of making mechanical things that's immune to at least some kinds of things.
+
+00:01:06.560 --> 00:01:35.560
+You have to have damage or errors. The trouble with the kind of robots that industrial people use is that there's a kind of engineering philosophy called kits, keep it simple, stupid, and engineers in the space program and everywhere else are always trying to find the simplest way to do something, and because they think that'll be more reliable because it has fewer parts.
+
+00:01:35.560 --> 00:01:46.560
+But in fact in the long run it's less reliable because each part matters too much, and so that's another direction to go, which is not being practiced very much.
+
+00:01:46.560 --> 00:01:57.570
+But I'd like to see more people understand that keep it complicated, stupid, is the right thing to do in the computer age.

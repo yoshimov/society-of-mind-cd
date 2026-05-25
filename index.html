@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Society of Mind CD-ROM Viewer</title>
+<style>
+  body { margin: 0; font-family: "Segoe UI", sans-serif; background: #f7f4ea; color: #222; }
+  header { padding: 24px 28px 10px; }
+  h1 { margin: 0 0 6px; font-size: 28px; }
+  .meta { margin: 0; color: #555; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; padding: 20px 28px 32px; }
+  .item { background: white; border: 1px solid #d8d1bf; border-radius: 8px; padding: 14px; }
+  h2 { margin: 0 0 10px; font-size: 16px; font-weight: 650; line-height: 1.3; }
+  video { width: 100%; background: #111; aspect-ratio: 4 / 3; }
+  a { color: #075985; }
+  p { margin: 8px 0 0; }
+
+  .video-shell { position: relative; width: 100%; background: #111; }
+  .video-shell video { display: block; width: 100%; }
+  .subtitle-overlay {
+    position: absolute;
+    left: 5%;
+    right: 5%;
+    bottom: 10%;
+    z-index: 2;
+    display: none;
+    padding: 6px 8px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.68);
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.45;
+    text-align: center;
+    text-shadow: 0 1px 1px #000;
+    pointer-events: none;
+    white-space: normal;
+  }
+</style>
+<body>
+  <header>
+    <h1>Society of Mind CD-ROM Viewer</h1>
+    <p class="meta">90 QuickTime movies restored from the HyperCard CD-ROM image.</p>
+  </header>
+  <main>
+      <article class="item">
+        <h2>01.1 How does the mind work?</h2>
+        <video controls preload="metadata" src="MP4/01.1 How does the mind work_.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/01.1 How does the mind work_.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/01.1 How does the mind work_.en.vtt">
+        </video>
+        <p><a href="MP4/01.1 How does the mind work_.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>01.1 Society of Mind theory</h2>
+        <video controls preload="metadata" src="MP4/01.1 Society of Mind theory.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/01.1 Society of Mind theory.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/01.1 Society of Mind theory.en.vtt">
+        </video>
+        <p><a href="MP4/01.1 Society of Mind theory.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>01.1 Three theories with parts</h2>
+        <video controls preload="metadata" src="MP4/01.1 Three theories with parts.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/01.1 Three theories with parts.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/01.1 Three theories with parts.en.vtt">
+        </video>
+        <p><a href="MP4/01.1 Three theories with parts.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>01.1 Two common theories</h2>
+        <video controls preload="metadata" src="MP4/01.1 Two common theories.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/01.1 Two common theories.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/01.1 Two common theories.en.vtt">
+        </video>
+        <p><a href="MP4/01.1 Two common theories.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>01.4 child plays with blocks</h2>
+        <video controls preload="metadata" src="MP4/01.4 child plays with blocks.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/01.4 child plays with blocks.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/01.4 child plays with blocks.en.vtt">
+        </video>
+        <p><a href="MP4/01.4 child plays with blocks.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.4 Secret of Life</h2>
+        <video controls preload="metadata" src="MP4/02.4 Secret of Life.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.4 Secret of Life.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.4 Secret of Life.en.vtt">
+        </video>
+        <p><a href="MP4/02.4 Secret of Life.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Block Builder Machine</h2>
+        <video controls preload="metadata" src="MP4/02.5 Block Builder Machine.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Block Builder Machine.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Block Builder Machine.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Block Builder Machine.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Block Research</h2>
+        <video controls preload="metadata" src="MP4/02.5 Block Research.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Block Research.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Block Research.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Block Research.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Dead Ends</h2>
+        <video controls preload="metadata" src="MP4/02.5 Dead Ends.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Dead Ends.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Dead Ends.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Dead Ends.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Force feed back machine</h2>
+        <video controls preload="metadata" src="MP4/02.5 Force feed back machine.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Force feed back machine.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Force feed back machine.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Force feed back machine.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Force Feedback</h2>
+        <video controls preload="metadata" src="MP4/02.5 Force Feedback.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Force Feedback.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Force Feedback.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Force Feedback.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Machine Vision</h2>
+        <video controls preload="metadata" src="MP4/02.5 Machine Vision.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Machine Vision.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Machine Vision.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Machine Vision.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 PhD Theses</h2>
+        <video controls preload="metadata" src="MP4/02.5 PhD Theses.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 PhD Theses.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 PhD Theses.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 PhD Theses.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.5 Visualizing Ahead</h2>
+        <video controls preload="metadata" src="MP4/02.5 Visualizing Ahead.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.5 Visualizing Ahead.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.5 Visualizing Ahead.en.vtt">
+        </video>
+        <p><a href="MP4/02.5 Visualizing Ahead.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.6 I Can&#x27;t Be a Machine</h2>
+        <video controls preload="metadata" src="MP4/02.6 I Can&#x27;t Be a Machine.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.6 I Can&#x27;t Be a Machine.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.6 I Can&#x27;t Be a Machine.en.vtt">
+        </video>
+        <p><a href="MP4/02.6 I Can&#x27;t Be a Machine.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>02.6 Prejudice against Machines</h2>
+        <video controls preload="metadata" src="MP4/02.6 Prejudice against Machines.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/02.6 Prejudice against Machines.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/02.6 Prejudice against Machines.en.vtt">
+        </video>
+        <p><a href="MP4/02.6 Prejudice against Machines.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>03.1 Wrecker I</h2>
+        <video controls preload="metadata" src="MP4/03.1 Wrecker I.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/03.1 Wrecker I.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/03.1 Wrecker I.en.vtt">
+        </video>
+        <p><a href="MP4/03.1 Wrecker I.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>03.1 Wrecker II</h2>
+        <video controls preload="metadata" src="MP4/03.1 Wrecker II.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/03.1 Wrecker II.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/03.1 Wrecker II.en.vtt">
+        </video>
+        <p><a href="MP4/03.1 Wrecker II.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>03.1 Wrecker III</h2>
+        <video controls preload="metadata" src="MP4/03.1 Wrecker III.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/03.1 Wrecker III.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/03.1 Wrecker III.en.vtt">
+        </video>
+        <p><a href="MP4/03.1 Wrecker III.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>04.1 The Self</h2>
+        <video controls preload="metadata" src="MP4/04.1 The Self.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/04.1 The Self.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/04.1 The Self.en.vtt">
+        </video>
+        <p><a href="MP4/04.1 The Self.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>04.3 Soul to Soul</h2>
+        <video controls preload="metadata" src="MP4/04.3 Soul to Soul.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/04.3 Soul to Soul.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/04.3 Soul to Soul.en.vtt">
+        </video>
+        <p><a href="MP4/04.3 Soul to Soul.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>06.1 Conscious Theory</h2>
+        <video controls preload="metadata" src="MP4/06.1 Conscious Theory.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/06.1 Conscious Theory.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/06.1 Conscious Theory.en.vtt">
+        </video>
+        <p><a href="MP4/06.1 Conscious Theory.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>06.1 Consciousness</h2>
+        <video controls preload="metadata" src="MP4/06.1 Consciousness.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/06.1 Consciousness.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/06.1 Consciousness.en.vtt">
+        </video>
+        <p><a href="MP4/06.1 Consciousness.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>06.8 Thinking</h2>
+        <video controls preload="metadata" src="MP4/06.8 Thinking.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/06.8 Thinking.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/06.8 Thinking.en.vtt">
+        </video>
+        <p><a href="MP4/06.8 Thinking.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>07.2 CYC Learn Mach</h2>
+        <video controls preload="metadata" src="MP4/07.2 CYC Learn Mach.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/07.2 CYC Learn Mach.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/07.2 CYC Learn Mach.en.vtt">
+        </video>
+        <p><a href="MP4/07.2 CYC Learn Mach.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>07.2 CYC Learn Mach2</h2>
+        <video controls preload="metadata" src="MP4/07.2 CYC Learn Mach2.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/07.2 CYC Learn Mach2.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/07.2 CYC Learn Mach2.en.vtt">
+        </video>
+        <p><a href="MP4/07.2 CYC Learn Mach2.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>07.5 Skinner &amp; Me</h2>
+        <video controls preload="metadata" src="MP4/07.5 Skinner &amp; Me.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/07.5 Skinner &amp; Me.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/07.5 Skinner &amp; Me.en.vtt">
+        </video>
+        <p><a href="MP4/07.5 Skinner &amp; Me.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>10.4 Papert&#x27;s Principle</h2>
+        <video controls preload="metadata" src="MP4/10.4 Papert&#x27;s Principle.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/10.4 Papert&#x27;s Principle.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/10.4 Papert&#x27;s Principle.en.vtt">
+        </video>
+        <p><a href="MP4/10.4 Papert&#x27;s Principle.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>14.5 Lateral thinking</h2>
+        <video controls preload="metadata" src="MP4/14.5 Lateral thinking.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/14.5 Lateral thinking.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/14.5 Lateral thinking.en.vtt">
+        </video>
+        <p><a href="MP4/14.5 Lateral thinking.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>15.8 Long Term Memory</h2>
+        <video controls preload="metadata" src="MP4/15.8 Long Term Memory.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/15.8 Long Term Memory.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/15.8 Long Term Memory.en.vtt">
+        </video>
+        <p><a href="MP4/15.8 Long Term Memory.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>15.8 Memory Take 1</h2>
+        <video controls preload="metadata" src="MP4/15.8 Memory Take 1.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/15.8 Memory Take 1.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/15.8 Memory Take 1.en.vtt">
+        </video>
+        <p><a href="MP4/15.8 Memory Take 1.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>15.8 Short Term Memory</h2>
+        <video controls preload="metadata" src="MP4/15.8 Short Term Memory.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/15.8 Short Term Memory.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/15.8 Short Term Memory.en.vtt">
+        </video>
+        <p><a href="MP4/15.8 Short Term Memory.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>15.8 Two Kinds of Memory</h2>
+        <video controls preload="metadata" src="MP4/15.8 Two Kinds of Memory.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/15.8 Two Kinds of Memory.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/15.8 Two Kinds of Memory.en.vtt">
+        </video>
+        <p><a href="MP4/15.8 Two Kinds of Memory.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>16.1 Culture Changing</h2>
+        <video controls preload="metadata" src="MP4/16.1 Culture Changing.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/16.1 Culture Changing.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/16.1 Culture Changing.en.vtt">
+        </video>
+        <p><a href="MP4/16.1 Culture Changing.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>16.1 Emotions</h2>
+        <video controls preload="metadata" src="MP4/16.1 Emotions.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/16.1 Emotions.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/16.1 Emotions.en.vtt">
+        </video>
+        <p><a href="MP4/16.1 Emotions.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>16.3 ShadowDog.moov</h2>
+        <video controls preload="metadata" src="MP4/16.3 ShadowDog.moov.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/16.3 ShadowDog.moov.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/16.3 ShadowDog.moov.en.vtt">
+        </video>
+        <p><a href="MP4/16.3 ShadowDog.moov.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>17.1 Learn By Trying</h2>
+        <video controls preload="metadata" src="MP4/17.1 Learn By Trying.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/17.1 Learn By Trying.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/17.1 Learn By Trying.en.vtt">
+        </video>
+        <p><a href="MP4/17.1 Learn By Trying.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>18.1  In Real Life</h2>
+        <video controls preload="metadata" src="MP4/18.1  In Real Life.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/18.1  In Real Life.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/18.1  In Real Life.en.vtt">
+        </video>
+        <p><a href="MP4/18.1  In Real Life.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>18.4  Logic is only for Math</h2>
+        <video controls preload="metadata" src="MP4/18.4  Logic is only for Math.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/18.4  Logic is only for Math.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/18.4  Logic is only for Math.en.vtt">
+        </video>
+        <p><a href="MP4/18.4  Logic is only for Math.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>18.4 Logic Doesn&#x27;t Work</h2>
+        <video controls preload="metadata" src="MP4/18.4 Logic Doesn&#x27;t Work.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/18.4 Logic Doesn&#x27;t Work.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/18.4 Logic Doesn&#x27;t Work.en.vtt">
+        </video>
+        <p><a href="MP4/18.4 Logic Doesn&#x27;t Work.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>18.8 Math Alive</h2>
+        <video controls preload="metadata" src="MP4/18.8 Math Alive.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/18.8 Math Alive.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/18.8 Math Alive.en.vtt">
+        </video>
+        <p><a href="MP4/18.8 Math Alive.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>18.8 Math Alive 3</h2>
+        <video controls preload="metadata" src="MP4/18.8 Math Alive 3.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/18.8 Math Alive 3.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/18.8 Math Alive 3.en.vtt">
+        </video>
+        <p><a href="MP4/18.8 Math Alive 3.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>18.8 No Math Words</h2>
+        <video controls preload="metadata" src="MP4/18.8 No Math Words.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/18.8 No Math Words.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/18.8 No Math Words.en.vtt">
+        </video>
+        <p><a href="MP4/18.8 No Math Words.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>19.10 Computer Vision 1</h2>
+        <video controls preload="metadata" src="MP4/19.10 Computer Vision 1.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/19.10 Computer Vision 1.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/19.10 Computer Vision 1.en.vtt">
+        </video>
+        <p><a href="MP4/19.10 Computer Vision 1.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>19.4 Apple Memory</h2>
+        <video controls preload="metadata" src="MP4/19.4 Apple Memory.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/19.4 Apple Memory.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/19.4 Apple Memory.en.vtt">
+        </video>
+        <p><a href="MP4/19.4 Apple Memory.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.8 K-Lines etc.</h2>
+        <video controls preload="metadata" src="MP4/20.8 K-Lines etc..mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.8 K-Lines etc..ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.8 K-Lines etc..en.vtt">
+        </video>
+        <p><a href="MP4/20.8 K-Lines etc..mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.8 Neural Net A</h2>
+        <video controls preload="metadata" src="MP4/20.8 Neural Net A.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.8 Neural Net A.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.8 Neural Net A.en.vtt">
+        </video>
+        <p><a href="MP4/20.8 Neural Net A.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.8 Neural Net ABC</h2>
+        <video controls preload="metadata" src="MP4/20.8 Neural Net ABC.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.8 Neural Net ABC.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.8 Neural Net ABC.en.vtt">
+        </video>
+        <p><a href="MP4/20.8 Neural Net ABC.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.8 Neural Net B</h2>
+        <video controls preload="metadata" src="MP4/20.8 Neural Net B.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.8 Neural Net B.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.8 Neural Net B.en.vtt">
+        </video>
+        <p><a href="MP4/20.8 Neural Net B.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.8 Neural Net C</h2>
+        <video controls preload="metadata" src="MP4/20.8 Neural Net C.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.8 Neural Net C.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.8 Neural Net C.en.vtt">
+        </video>
+        <p><a href="MP4/20.8 Neural Net C.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.9.1 Three Layer Neural Net</h2>
+        <video controls preload="metadata" src="MP4/20.9.1 Three Layer Neural Net.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.9.1 Three Layer Neural Net.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.9.1 Three Layer Neural Net.en.vtt">
+        </video>
+        <p><a href="MP4/20.9.1 Three Layer Neural Net.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>20.9.2 Learning Neural Net</h2>
+        <video controls preload="metadata" src="MP4/20.9.2 Learning Neural Net.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/20.9.2 Learning Neural Net.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/20.9.2 Learning Neural Net.en.vtt">
+        </video>
+        <p><a href="MP4/20.9.2 Learning Neural Net.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>21.3 Dog catches Ball</h2>
+        <video controls preload="metadata" src="MP4/21.3 Dog catches Ball.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/21.3 Dog catches Ball.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/21.3 Dog catches Ball.en.vtt">
+        </video>
+        <p><a href="MP4/21.3 Dog catches Ball.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>22.3 De-specialize</h2>
+        <video controls preload="metadata" src="MP4/22.3 De-specialize.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/22.3 De-specialize.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/22.3 De-specialize.en.vtt">
+        </video>
+        <p><a href="MP4/22.3 De-specialize.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>24.4 Frames Replace Logic</h2>
+        <video controls preload="metadata" src="MP4/24.4 Frames Replace Logic.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/24.4 Frames Replace Logic.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/24.4 Frames Replace Logic.en.vtt">
+        </video>
+        <p><a href="MP4/24.4 Frames Replace Logic.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>24.7 Picture Frames</h2>
+        <video controls preload="metadata" src="MP4/24.7 Picture Frames.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/24.7 Picture Frames.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/24.7 Picture Frames.en.vtt">
+        </video>
+        <p><a href="MP4/24.7 Picture Frames.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>25.1 Cube Animation</h2>
+        <video controls preload="metadata" src="MP4/25.1 Cube Animation.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/25.1 Cube Animation.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/25.1 Cube Animation.en.vtt">
+        </video>
+        <p><a href="MP4/25.1 Cube Animation.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>25.2a Bounding Box</h2>
+        <video controls preload="metadata" src="MP4/25.2a Bounding Box.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/25.2a Bounding Box.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/25.2a Bounding Box.en.vtt">
+        </video>
+        <p><a href="MP4/25.2a Bounding Box.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>25.3 Nine Locations</h2>
+        <video controls preload="metadata" src="MP4/25.3 Nine Locations.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/25.3 Nine Locations.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/25.3 Nine Locations.en.vtt">
+        </video>
+        <p><a href="MP4/25.3 Nine Locations.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>25.6 Scott Fahlman Thesis</h2>
+        <video controls preload="metadata" src="MP4/25.6 Scott Fahlman Thesis.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/25.6 Scott Fahlman Thesis.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/25.6 Scott Fahlman Thesis.en.vtt">
+        </video>
+        <p><a href="MP4/25.6 Scott Fahlman Thesis.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>25.6 Terry Winograd Thesis</h2>
+        <video controls preload="metadata" src="MP4/25.6 Terry Winograd Thesis.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/25.6 Terry Winograd Thesis.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/25.6 Terry Winograd Thesis.en.vtt">
+        </video>
+        <p><a href="MP4/25.6 Terry Winograd Thesis.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>26.1 Basic Mental Operations</h2>
+        <video controls preload="metadata" src="MP4/26.1 Basic Mental Operations.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/26.1 Basic Mental Operations.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/26.1 Basic Mental Operations.en.vtt">
+        </video>
+        <p><a href="MP4/26.1 Basic Mental Operations.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>26.1 What Am I Thinking?</h2>
+        <video controls preload="metadata" src="MP4/26.1 What Am I Thinking_.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/26.1 What Am I Thinking_.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/26.1 What Am I Thinking_.en.vtt">
+        </video>
+        <p><a href="MP4/26.1 What Am I Thinking_.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>26.5 Story Micro World</h2>
+        <video controls preload="metadata" src="MP4/26.5 Story Micro World.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/26.5 Story Micro World.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/26.5 Story Micro World.en.vtt">
+        </video>
+        <p><a href="MP4/26.5 Story Micro World.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>27.5 Jokes are Sinister</h2>
+        <video controls preload="metadata" src="MP4/27.5 Jokes are Sinister.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/27.5 Jokes are Sinister.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/27.5 Jokes are Sinister.en.vtt">
+        </video>
+        <p><a href="MP4/27.5 Jokes are Sinister.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>27.7 All Right Pages</h2>
+        <video controls preload="metadata" src="MP4/27.7 All Right Pages.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/27.7 All Right Pages.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/27.7 All Right Pages.en.vtt">
+        </video>
+        <p><a href="MP4/27.7 All Right Pages.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>30.0 Child Learning Mach</h2>
+        <video controls preload="metadata" src="MP4/30.0 Child Learning Mach.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/30.0 Child Learning Mach.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/30.0 Child Learning Mach.en.vtt">
+        </video>
+        <p><a href="MP4/30.0 Child Learning Mach.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>30.0 Learning Child Mach Audio</h2>
+        <video controls preload="metadata" src="MP4/30.0 Learning Child Mach Audio.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/30.0 Learning Child Mach Audio.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/30.0 Learning Child Mach Audio.en.vtt">
+        </video>
+        <p><a href="MP4/30.0 Learning Child Mach Audio.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>6.6 Signals</h2>
+        <video controls preload="metadata" src="MP4/6.6 Signals.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/6.6 Signals.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/6.6 Signals.en.vtt">
+        </video>
+        <p><a href="MP4/6.6 Signals.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>Chair</h2>
+        <video controls preload="metadata" src="MP4/Chair.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/Chair.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/Chair.en.vtt">
+        </video>
+        <p><a href="MP4/Chair.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>Jump</h2>
+        <video controls preload="metadata" src="MP4/Jump.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/Jump.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/Jump.en.vtt">
+        </video>
+        <p><a href="MP4/Jump.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Basketball</h2>
+        <video controls preload="metadata" src="MP4/L.R. Basketball.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Basketball.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Basketball.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Basketball.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Blue Missile</h2>
+        <video controls preload="metadata" src="MP4/L.R. Blue Missile.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Blue Missile.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Blue Missile.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Blue Missile.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Confocal Microscope</h2>
+        <video controls preload="metadata" src="MP4/L.R. Confocal Microscope.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Confocal Microscope.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Confocal Microscope.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Confocal Microscope.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Dan and Gene</h2>
+        <video controls preload="metadata" src="MP4/L.R. Dan and Gene.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Dan and Gene.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Dan and Gene.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Dan and Gene.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Four Clocks</h2>
+        <video controls preload="metadata" src="MP4/L.R. Four Clocks.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Four Clocks.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Four Clocks.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Four Clocks.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Gloria and Emperor</h2>
+        <video controls preload="metadata" src="MP4/L.R. Gloria and Emperor.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Gloria and Emperor.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Gloria and Emperor.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Gloria and Emperor.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Gloria&#x27;s Harp</h2>
+        <video controls preload="metadata" src="MP4/L.R. Gloria&#x27;s Harp.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Gloria&#x27;s Harp.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Gloria&#x27;s Harp.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Gloria&#x27;s Harp.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Kurzweil</h2>
+        <video controls preload="metadata" src="MP4/L.R. Kurzweil.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Kurzweil.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Kurzweil.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Kurzweil.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Martha&#x27;s Rubbing</h2>
+        <video controls preload="metadata" src="MP4/L.R. Martha&#x27;s Rubbing.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Martha&#x27;s Rubbing.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Martha&#x27;s Rubbing.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Martha&#x27;s Rubbing.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Mirrors</h2>
+        <video controls preload="metadata" src="MP4/L.R. Mirrors.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Mirrors.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Mirrors.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Mirrors.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Remote Manipulator</h2>
+        <video controls preload="metadata" src="MP4/L.R. Remote Manipulator.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Remote Manipulator.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Remote Manipulator.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Remote Manipulator.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>L.R. Snarc</h2>
+        <video controls preload="metadata" src="MP4/L.R. Snarc.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/L.R. Snarc.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/L.R. Snarc.en.vtt">
+        </video>
+        <p><a href="MP4/L.R. Snarc.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>Mind</h2>
+        <video controls preload="metadata" src="MP4/Mind.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/Mind.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/Mind.en.vtt">
+        </video>
+        <p><a href="MP4/Mind.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>MirrorSpin</h2>
+        <video controls preload="metadata" src="MP4/MirrorSpin.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/MirrorSpin.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/MirrorSpin.en.vtt">
+        </video>
+        <p><a href="MP4/MirrorSpin.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>old Title Movie</h2>
+        <video controls preload="metadata" src="MP4/old Title Movie.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/old Title Movie.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/old Title Movie.en.vtt">
+        </video>
+        <p><a href="MP4/old Title Movie.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>Society</h2>
+        <video controls preload="metadata" src="MP4/Society.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/Society.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/Society.en.vtt">
+        </video>
+        <p><a href="MP4/Society.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>T.L.  12 DOF Manipulator</h2>
+        <video controls preload="metadata" src="MP4/T.L.  12 DOF Manipulator.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/T.L.  12 DOF Manipulator.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/T.L.  12 DOF Manipulator.en.vtt">
+        </video>
+        <p><a href="MP4/T.L.  12 DOF Manipulator.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>Time Line- Harvard Student</h2>
+        <video controls preload="metadata" src="MP4/Time Line- Harvard Student.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/Time Line- Harvard Student.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/Time Line- Harvard Student.en.vtt">
+        </video>
+        <p><a href="MP4/Time Line- Harvard Student.mp4">Open file</a></p>
+      </article>
+      <article class="item">
+        <h2>Title Movie</h2>
+        <video controls preload="metadata" src="MP4/Title Movie.mp4">
+          <track kind="subtitles" srclang="ja" label="日本語" src="Subtitles/Title Movie.ja.vtt" default>
+          <track kind="subtitles" srclang="en" label="English" src="Subtitles/Title Movie.en.vtt">
+        </video>
+        <p><a href="MP4/Title Movie.mp4">Open file</a></p>
+      </article>
+  </main>
+
+<script>
+window.SOCIETY_JA_SUBTITLES = {"MP4/01.1 How does the mind work_.mp4":[[0.85,3.27,"人々を尋ねると、彼らは何ですか?"],[3.27,5.085,"とはいえ、まあ、私です。"],[5.085,6.295,"それは何ですか?"],[6.295,13.253,"まあ、哲学のコースを勉強していたら、多分彼らは言うでしょう、よく、私は体と心を持っています。"],[13.253,19.605,"と私は言う, よく, 私たちは、体についてすべての知っている, そして、人間の体は、"],[19.605,28.529,"とにかくギニア豚体とは全く異なっていません, そう、それについてそれほど素晴らしいものではありません. それはどのよう"],[28.529,30.344,"に動作するかを除きます。"],[30.344,31.544,"マインドとは?"],[31.544,32.31,"そして..."],[32.35,34.773,"あなたの心はどのように機能しますか?"],[34.773,37.735,"そして、あなたは、通常、全く理論を得ません。"],[37.735,44.6,"誰かが言う、よく、内部に、自己があり、それは考え、それが決定し、それが決定する方法がわからない場合は、"],[44.6,46.35,"それは自由意志を使用する。"],[46.35,48.413,"まあ、その理論ではありません。"],[48.413,51.44,"理論は、いくつかの部分を持っている何かです。"],[51.44,58.042,"説明を作成することができるように、いくつかの構造と相互作用できるものを持っている必要があります。"],[58.042,58.18,"."],[58.18,64.18,"部品や関係が部品に関連しない限り、説明することはできません。"]],"MP4/01.1 Society of Mind theory.mp4":[[2.19,11.156,"さて、マインドの社会は一種の4つの理論であり、その理論のそれぞれが素晴らしく、それぞれの物語の部分です。"],[11.156,12.362,"真の物語とは?"],[12.362,14.776,"真の物語は恐ろしい複雑です。"],[14.776,21.845,"おそらく、脳はこれらのさまざまなことをするために400の異なる機械を持っています。"],[21.845,28.052,"そして、その人たちが何なのかわからないので、どこかで始めてもらいました。"],[28.052,32.19,"そこで、この本を一種のサイクルとして書きました。"],[32.19,34.713,"心理学小説ブック、そこに何ができる?"],[34.713,38.358,"どんな大きな心が好きなのかモデルを作ってみましょう。"],[38.358,41.723,"途中で持っていたアイデアの半分を投げ出しました。"],[41.723,43.826,"とてもうまくいかないからです。"],[43.826,51.396,"そして、今から100年を経ってから100年を経ったのに、マインドの社会を読んでみたいと思い、この大きな本は、"],[51.396,53.919,"マインドの働き方についてありました。"],[53.919,56.863,"そして、これが私が望むことを願っています。"],[56.863,62.19,"これらの特定の理論が正しいか、正しいか間違っているかどうかは関係ありません。"],[62.19,68.663,"重要なことは、心の良い理論が何であるかのイメージを提示する本である必要があり、それが何であるかではなく、"],[68.663,70.406,"まだそれを知らないからです。"],[70.406,75.136,"しかし、私が言うことができる限り、それが好きなものと言う他の本はありません。"],[75.136,77.999,"そして、それは本当に持っている必要があります。"],[77.999,85.344,"30 異なる代理店やエージェントの異なる部分がどのように相互作用するかについて話しているセクション10で章, あなたが"],[85.344,92.19,"非常に多くのシステムを持っているときに出てくる問題は何ですか, そして、どのように多くのシステムが正しいです."],[92.19,94.072,"どうやって整理できますか?"],[94.072,101.453,"なので、本のもう半分の半分を持っているのは素敵で、今から100年のバージョンを持つのはいいでしょうが、"],[101.453,103.19,"今はできるのは最高です。"]],"MP4/01.1 Three theories with parts.mp4":[[1.49,12.391,"しかし、より多くの構造を持つ他の3つまたは4つの理論があり、私のお気に入りのものは、世紀、1900年、"],[12.391,22.009,"その世紀の回転の周りでSigmund Freudによって提案されている一般的な考えであり、"],[22.009,29.49,"そして1960年代に1930年代にジャン・ピエージが提案した1つです。"],[29.49,31.49,"スイスの子供の心理学者です。"],[31.49,33.061,"子どもを勉強しました。"],[33.061,41.49,"よく, フロイトは、あまりにも研究の子供を選別, しかし、彼は大人が自分の幼年期について述べた事を通してそれらを研究し"],[41.49,44.49,"ました, それほど信頼できません, 多分."],[44.49,50.157,"そして、三つ目は、アニマル行動観察者だったニコ・ティンベルゲンです。"],[50.157,54.49,"そして、他の誰もが一緒に入っているのかもしれません。"],[54.49,60.648,"まあ、彼はとコンラッドロレンツは、動物が何をしているかを記述する方法について。"],[60.648,64.595,"そこで、この3人の人がより良い理論を持っています。"],[64.595,66.49,"パーツに理論があります。"]],"MP4/01.1 Two common theories.mp4":[[2.1,4.756,"それでは、一般的な理論は何ですか?"],[4.756,9.756,"まあ、自己論や魂論があり、それは基本的に何も理論ではありません。"],[9.756,16.944,"あなたの中には、その人の中にいる人ばかりで、その人の中に、もう一つ考えているものがあります。"],[16.944,20.381,"そして、それはそれらの無限の回帰の1つです。"],[20.381,21.788,"反対論があります。"],[21.788,29.131,"行動理論は、人だけがルール、調整された反射、スキーマの関連付けの巨大な束であると言うだけです。"],[29.131,32.1,"この考えには100の同義語があります。"],[32.1,35.507,"脳に大きなファイリングキャビネットがあります。"],[35.507,43.656,"特定の刺激が起こるとき、あなたはそれを見て、そこに規則があります、そして、それが起こるならば、それは言います。"],[43.656,47.952,"つまり、他の極端のソートであり、それは理論ではありません。"],[47.952,52.1,"それは部品を持っていますが、それは関係を持っていません。"],[52.1,54.619,"そのライブラリに構造はありません。"],[54.619,56.1,"質問には答えません。"]],"MP4/01.4 child plays with blocks.mp4":[],"MP4/02.4 Secret of Life.mp4":[[2.19,4.455,"人生の秘密は何ですか?"],[4.455,9.19,"生きた素材と素材、死んだ素材の違いは何ですか?"],[9.19,20.19,"そして、数世紀の最後のカップルのすべての科学的発見が懸念されている限り、任意の謎、任意の特別な要素ではないようです。"],[20.19,25.19,"細胞は機械の非常に複雑な部分です。"],[25.19,31.296,"そこには、最も単純な細菌でさえ1000種類のタンパク質があり、"],[31.296,38.19,"それぞれがいくつかのトリッキーな小さな仕事をするように設計されている。"],[38.19,49.19,"そして、数千の遺伝子だけで再現する細胞を作ることができるのは驚くべきことを見つけましたが、その状況はそうである。"],[49.19,59.223,"誰もそのすべてを理解していませんが、例えば、E. coli、それらの遺伝子の約500、"],[59.223,63.19,"もう数年は残りの部分を理解します。"]],"MP4/02.5 Block Builder Machine.mp4":[[0.0,16.727,"初期のロボットアームの映像から始まり、1965年頃にボールピンスポッティングマシンを造るフォーチュンを作った後、"],[16.727,23.0,"AMFがメインフレームをデザインしました。"],[23.0,28.326,"その後、シーンに入る若い男はビル・ゴスバーです。"],[28.326,36.538,"ドナルド・クヌースは、世界最大規模の19世紀の数学者として言及しています。"],[36.538,48.078,"なぜなら、彼は、継続的分数と高速コンピューティングパイの理論と、他に誰も何をすべきかを知らないからです。"],[48.078,52.739,"あまりにも悪いのは片手しか持っていません。"],[52.739,56.29,"ロボットを2つの手で作りました。"],[56.29,77.53,"この日は、私が知っている限り、これは我々が最初の研究ロボットのために使用した当社のPDP-6コンピュータです。"]],"MP4/02.5 Block Research.mp4":[[0.0,10.3,"マインド・社会のアイデアのほとんどが、ブロックでロボットをビルドするプロジェクトで。"],[10.3,17.4,"コンピュータが物事をやらせることができれば、面白いと判断しました"],[17.4,22.36,"1960年代初頭の現実世界。"],[22.36,28.64,"そこで、テレビカメラ間でインターフェイスを構築するために、多くのエンジニアリングを行う必要がありました"],[28.64,33.64,"そしてコンピュータおよび機械手。"],[33.64,40.64,"そこで、ブロックを見つけたり、それらに何かを作ったりするマシンを作る必要がありました。"],[40.64,49.64,"プログラミングの問題は基本的に、たくさんのオブジェクトを持つテーブルを持っていた。"],[49.64,59.53,"オブジェクトをビルドすると、その例がいいと思います。"],[59.53,67.53,"そして、私たちはこのシーンでマシンを直面し、別のシーンをビルドします。"],[67.53,76.53,"この研究のほとんどは、最も単純な種類のことを行うための非常に難しい、長いプロジェクトでした"],[76.53,83.53,"知的であることは、それを試すことなく行う方法を知っていると思います。"],[83.53,91.78,"しかし、18ヶ月の子供が何をしているか、または2歳の子供が、午後に見れば"],[91.78,104.2,"何かと遊ぶとき、あらゆる種類のものを見ることができます。"],[104.2,107.2,"久しぶりに行きます。"],[107.2,114.2,"ビデオを遅くし、何百もの実験を監視すると、子供は数分ごとに行われます。"],[114.2,121.2,"子供の注意のスパンについて話すとき、彼らは物事を行うことを認識"],[121.2,127.2,"非常に少数の大人は、その難しい作業を夢見ていました。"]],"MP4/02.5 Dead Ends.mp4":[[0.05,9.448,"問題は、彼らが常に死に終って、あなたが見ている、私はブロックで構築したり、水や何かでカップを充填したり、"],[9.448,14.327,"この問題を学ぶためにコンピュータを得ることができます?"],[14.327,19.207,"自分の考えが少しの断片がうまくいくかどうかを調べます。"],[19.207,27.881,"しかし、次の研究者は、この日に、これらの種類のコメントを保存するための良い方法はありませんので、"],[27.881,30.05,"開始する必要があります。"],[30.05,34.83,"常識のスキルと知識の破片を1か所に。"]],"MP4/02.5 Force feed back machine.mp4":[],"MP4/02.5 Force Feedback.mp4":[[0.5,11.5,"この場合、手は手首に非常に敏感な力探知器を持ち、従って棒が側面に少し軸受けに当たるとき、"],[11.5,26.25,"機械はそれがオフ センターであることを実現し、それが穴で合うまでねじを回すそれのモーターがあるテーブルに信号を送ります"],[26.25,26.5,"。"],[26.5,34.357,"この種類のフィードバックまたはアーム内のいくつかの種類のコンプライアンスの柔軟性のいずれかを持っていることは、"],[34.357,40.5,"あまりにも遠く引き出しを引き出し、それをプッシュすると、ちょうどジャムのようにします。"]],"MP4/02.5 Machine Vision.mp4":[[0.0,8.162,"つまり、ロボットの心の中で見てみると、ブロック操作のタスクが見られます。"],[8.162,16.097,"ブロックをつかみ、もうひとつのキューブの上に置くという外部ビューです。"],[16.097,28.792,"ここでは、9つの目に見えるエッジを見つけるために、キューブの輪郭を非常にゆっくりと横断するビジョンシステムです。"],[28.792,33.1,"それはそれらのすべての9つを得ました、"],[33.1,35.229,"あまり一般的ではありません。"],[35.229,42.074,"通常は7/8か8か7か8か8か7か8か8か7か8か8か8か、残りがどこにいるか推測します。"],[42.074,42.53,"です。"]],"MP4/02.5 PhD Theses.mp4":[[0.0,8.365,"これは、いくつかのPh.D.のこれらであることが終わった, カール・ヒーウィットとジェリー・ススマンとパット・ウィンス"],[8.365,11.2,"トン, そして、テリー・ウィンオグラード"],[11.2,19.32,"この初期ブロックの世界で起きた問題から、これらをすべて構築しました。"]],"MP4/02.5 Visualizing Ahead.mp4":[[3.34,13.488,"そこで、計画についてたくさん学び、さらにもっともっと考えてみると、子供は話せなかったことを視覚化することを学びます。"],[13.488,18.738,"お問い合わせ 大きいブロックで2つのブロックが表示されます。"],[18.738,28.886,"今、あなたは頭の中で行動の影響を予測できないので、それは非常に重要なことであることを期待することができます、そして、"],[28.886,33.61,"あなたは先に複数のステップを計画することはできません。"],[33.61,35.36,"ロボットが行くと再び"],[35.36,41.197,"ビルドを学ぶには、それを行うことができるはずです。"],[41.197,46.1,"そして、ここ10年で始まったばかりの人達が"],[46.1,50.84,"ロボットがアクションの結果を想像できるようにする方法を考える。"]],"MP4/02.6 I Can't Be a Machine.mp4":[[2.29,5.796,"たくさんの人が言うと、機械ではない。"],[5.796,9.107,"そして、なぜそうではありませんか?"],[9.107,11.639,"とはいえ、機械も考えない。"],[11.639,14.755,"とはいえ、機械がどう思いますか?"],[14.755,19.819,"そして答えは、よく、機械に非常に簡単です沸騰します。"],[19.819,24.299,"私たちは、彼らが何をしているかを知っています。"],[24.299,26.636,"そういうことはできない。"],[26.636,29.363,"神秘的であるべきだと考える。"],[29.363,32.09,"単なる機械的ではありません。"],[32.89,35.563,"なのでこれは引数ではありません。"],[35.563,39.238,"どんな考え方なのか、理解できないと言います。"],[39.238,46.923,"そこで、誰かが何かを行うためのコンピュータプログラムを作ることについて話しているのであれば、"],[46.923,55.61,"コンピュータがあまりにも単純なので、ほとんどの人が動作しないという一般的な反応は、ほとんどの人がいます。"],[55.61,58.951,"彼らはあまりにも明確で理解しやすいです。"],[58.951,61.29,"今、それは静かに、人々です。"],[61.29,67.415,"何百万もの指示を持つコンピュータプログラムがあり、それらの指示が異なる人々によって書かれていたら、"],[67.415,72.29,"あなたは非常に複雑なシステムを持っていて、誰もそれを理解することはできません。"],[72.29,78.004,"しかし、我々はあなたが得るプログラムが非常に慎重に設計され、"],[78.004,84.29,"彼らは正確にいくつかの特定の仕事をするという考えに使われています。"],[84.29,89.28,"そして、私たちのステレオタイプは、事故に基づいています。"],[89.28,98.726,"つまり、非常に単純なコンピュータプログラムを知り、コンピュータがこれまでできることを想定しているだけでは、"],[98.726,102.29,"これらの簡単なことと同じくらいでしょう。"]],"MP4/02.6 Prejudice against Machines.mp4":[[1.3,9.458,"人が一種の機械であるという考えで多くの人が問題を持っています。"],[9.458,16.3,"こういったのは、機械に対する一種の偏見だと思います。"],[16.3,21.142,"今、脳は、脳細胞が100億頭の脳細胞だと思う。"],[21.142,28.3,"ほとんどの人は、何十億もの手段を知りませんが、それは数多くあります。"],[28.3,37.203,"側面に千単位の立方体があり、各面に数百万単位のユニットがあります。"],[37.203,40.44,"小さな四角で考えてみる。"],[40.44,44.158,"そして、それが1000の深さなら、それは億です。"],[44.158,51.44,"それぞれの面に千インチの立方体と同じくらい考えてみると、何十億立方センチメートルの立方体です。"],[51.44,64.44,"脳は、各脳細胞が他のものへの何百も何千もの接続を持っているので、それよりもはるかに複雑です。"],[64.44,66.46,"それでは侮辱とは?"],[66.46,75.44,"百十億の部品、千のトリリオン、百のトリリオンの部品を千倍の機械であると言うなら、"],[75.44,80.882,"絶縁されるかどうかをよく知りません。"],[80.882,88.44,"砂の百粒で作られたと考えたなら、それは侮辱的です。"],[88.44,90.238,"汚れの大きい山だけ。"],[90.238,95.271,"しかし、そのようなことについて考える方法がわかりません。"],[95.271,104.44,"人が理解できる最も複雑なマシンは、テレタイプの内側やそのようなものなど、数百枚の部分があると思います。"],[105.44,115.164,"そのため、単語の意味を理解するために使用した場合, いくつかの例の面で特定の単語の, そして、"],[115.164,123.44,"誰かが言う, あなたは、この巨大な用語構造のために同じ単語を使うことができます."],[123.44,129.586,"脳が一種の機械であると言うとき、心はそれを受け入れているとは思いません、"],[129.586,137.44,"そして彼らはまだ何人かの愚かに薄くなっているおもちゃであり、人々はそれを好きではありません。"]],"MP4/03.1 Wrecker I.mp4":[[1.84,8.29,"子どもが物事をどのように構築するかを学んでいるとき、たくさんの時間を費やしました。"],[8.29,11.436,"お問い合わせ どこまで行けばいいですか?"],[11.436,20.245,"そして、私は私の背後にあるすべてのことを考えていましたが、私はプリンストンで大学院の学生だったとき、それは毎晩、"],[20.245,25.436,"コーヒーカップパイリングコンテストがあるだろうことを判明しました。"],[25.436,28.582,"ここまで約100人の学生たちが集うので。"],[28.582,34.56,"カップとソーサーをここに入れ、落ちる前に部屋から抜け出さなくてはなりません。"],[34.56,37.136,"そして、次の人は次のいずれかを置く。"],[37.136,43.72,"当然のことながら、椅子の上に登る必要があるまで、7フィートまたは8フィートの高さになるもの。"]],"MP4/03.1 Wrecker II.mp4":[[2.38,6.567,"レコードについて何かを見せることができます。"],[6.567,9.993,"そこを離れることができませんでした。"],[9.993,13.8,"助けを借りるのにどれくらい優れているか。"]],"MP4/03.1 Wrecker III.mp4":[[0.43,2.826,"シェイクスピアと同じことです。"],[2.826,10.815,"ハムレットやMacbethなどのストーリーや、面白いことがたくさんあり、大きな合併症の塔を築きます。"],[10.815,14.01,"そして、あなたは離れることができません。"],[14.01,21.838,"あなたは大きな戦いを持っているので、, ロメオとジュリエット. 結局のところ、皆が殺到し、読者は、"],[21.838,27.43,"何が起こったのか心配する必要はありませんので、救済の気持ちで消えます。"]],"MP4/04.1 The Self.mp4":[[1.94,6.347,"そして、人々 は言うことを望みます, 尋ねたいです。"],[6.347,8.381,", 何がこの完全に保持?"],[8.381,16.008,"お問い合わせ 問題は、もちろん、何かが担当していますが、何かがひどくださるかもしれません。"],[16.008,23.635,"他の代理店に耳を傾け、それらが最も大きい叫んでいることを認めている回路の束かもしれません。"],[23.635,29.398,"そして、人が言うと、意識的な決定を下すのは、自己ではないでしょうか?"],[29.398,31.94,"質問は、それがどう思いますか?"],[31.94,35.853,"非常に複雑な場合は、部品から作ってもらいました。"],[35.853,38.136,"とてもシンプルで、無事です。"],[38.136,47.755,"そして、おそらく最終的な決定は、システムの一部がこの方法の難しさを引き出している非常に簡単な待機システムによって作られ"],[47.755,48.955,"ています。"],[48.955,51.89,"もう一方は少し難しい方法を引きます。"],[51.89,57.27,"そして、非常にトップレベルの決定は些細なものでなければなりません。"],[57.27,61.94,"それは、非常に壮大なものになるためにそこにある人がほしいです。"],[61.94,68.202,"上にはありますが、グランドが非常に小さくてポイントのようなものがないため、"],[68.202,73.955,"あまり賢くなっている脳の真ん中に小さな真珠のようなものはありません。"],[73.955,75.14,"分かりません。"]],"MP4/04.3 Soul to Soul.mp4":[[2.22,6.387,"機械が意識されるのはどういう意味ですか?"],[6.387,10.137,"答えはいつもですから、分かりません。"],[10.137,16.387,"人間と機械の違いに向き合っている質問のセットは全部あります。"],[16.387,19.303,"人が言うと、違いがあるはず。"],[19.303,22.22,"マシンはただ物事を行います。"],[22.22,23.887,"人間は感じます。"],[23.887,25.087,"考えます。"],[25.087,29.67,"そして、魂と呼ばれる魔法の部分さえあります。"],[29.67,32.22,"マシンに対するすべての引数"],[32.22,40.95,"思考の記述として、本当に質問です, よく, すべてが特定の方法で相互作用する部分で作られている場合, その後、"],[40.95,46.506,"あなたは、人々が自分の心について知っているすべてのことを説明する方法?"],[46.506,50.474,"そして、彼らは短い答えを見ることを期待しています。"],[50.474,59.045,"答えは、私たちが最後の40年を実験に費やしたように、物事を行うためにコンピュータを入手しようと試みています。"],[59.045,62.22,"プログラムを書く新しい方法を見つけます。"],[62.22,65.074,"人生の情緒を少しずつ受け止めます。"],[65.074,68.432,"その目標に向かってもう少し進んでいます。"],[68.432,70.782,"多分別のカップルがあります。"],[70.782,78.337,"数百 年 の フィギュア アウト その他の事柄. これらを1秒で解決することはできません。"],[78.337,81.359,"脳は400万年前に進化してきました。"],[81.359,85.22,"そして、40のパーツを模倣しようとしています。"]],"MP4/06.1 Conscious Theory.mp4":[[2.29,10.725,"そこで、マインドブック協会では、感情のいくつかの側面について様々な理論があります。"],[10.725,14.222,"意識する意味のいい理論があります。"],[14.222,19.365,"例えば、ほとんどの人にとって素晴らしいパズルです。"],[19.365,28.417,"さまざまなポイントの本は、彼らが意識で意味するものを記述しようとすると、ほとんどの人は、"],[28.417,35.0,"最近の記憶について少し物事であることを言うことを示唆しています。"],[35.0,38.0,"少し前に笑顔になったことに気づいたの?"],[38.0,40.842,"笑顔になれることを意識していますか?"],[40.842,42.042,"その答えは?"],[42.042,50.0,"答えは、いいえ、私はそれをやっていることを覚えていない、またははい、私は私がやったことを覚えていません。"],[50.0,60.0,"そして、その言葉を意識したのは、最近何をしたかについて少しの思い出を記述するために使われています。"],[60.0,66.519,"そして今では、コンピュータプログラムや多くのコンピュータプログラムに入れるのは非常に簡単ですが、"],[66.519,71.0,"最近やったことを記憶するための非常に精巧なシステムを持っています。"],[71.0,77.0,"そこで、何人かのコンピュータプログラムが人よりもはるかに意識的であると思います。"]],"MP4/06.1 Consciousness.mp4":[[1.46,11.159,"しかし、私は意識と自己認識によって意味するものは、単にこの小さなものの人々は、その選択について少し覚えている、"],[11.159,14.157,"または最近作る必要がある決定です。"],[14.157,17.332,"そこで機械を置くのはとても簡単です。"],[17.332,25.797,"たとえば、プログラミング言語 LISP を使うと、ほとんどの人が LISP プログラムを書くと、"],[25.797,30.206,"TRACE という何かをオンにすることができます。"],[30.206,33.38,"そして、プログラムが今までに入ったら"],[33.38,41.838,"トルーブルは、追跡、バックトレース、そしてそれが何をしたか、すべての選択肢を見つけることができる。"],[41.838,49.261,"そして、その種のレコードシステムを維持しているプログラムが、深く、深く意識しています。"],[49.261,54.612,"この LISP プログラムについて話したら、お答えできません。"],[54.612,55.993,"何も知りません。"],[55.993,62.38,"そして、意識は、何が起こっているのかの本当に些細で、表面的な側面だと思う。"],[63.38,67.462,"気になるところまで説明するのは大変ではありません。"],[67.462,71.38,"しかし、その点は、人が賢い意識を混乱させている。"]],"MP4/06.8 Thinking.mp4":[[0.43,9.725,"デスカルテスが言うと、彼が今まで言っていたら、私はそう思います、コギト・エルゴ・スム、彼はすぐにデッドエンドに達し、"],[9.725,11.007,"部品がないので。"],[11.007,16.936,"多分私の一部は思います, 多分、異なることを行ういくつかの部分があります。"],[16.936,19.981,", 多分単語の思考は良いではないです。"],[19.981,23.667,". しかし、それはあなたが使う言葉の一種です。"],[23.667,25.75,"言葉はどういう意味ですか?"],[25.75,32.0,"何かをやらない人を見ると、しばらくの間、しばらくの間、鉛筆で立っていなければ、"],[32.0,35.165,"その表情は、その顔のラテンだ。"],[35.165,38.962,"そして、その人が言うと、大丈夫です。"],[38.962,42.549,"これで、セット全体を記述できます。"],[42.549,51.41,"人が動いていないとき、何かが起きているように見え、それが我々が考えることを呼びます。"]],"MP4/07.2 CYC Learn Mach.mp4":[[0.0,9.275,"重要な問題の1つは、私が懸念している限り、コンピュータサイエンスと心理学のすべてでは、"],[9.275,15.962,"すべての子供が持っている知識の体を整理する方法を知っています。"],[15.962,27.394,"普通の世界では、何千ものものものものについて、あるいは少しの断片について、事実はわずか10万もの事実です。"],[27.394,32.14,"ドウグ・レネット、MCC社という当社の友人。"],[32.14,38.71,"オースティンは、よくあるデータベースを構築する最大の規模の試みだと思う。"],[38.71,47.654,"CYCと呼ばれ、コンピュータの一般的な知識をエンコードするための多くの興味深い方法を提案しました。"],[47.654,56.049,"しかし、闘争なしで、あなたはあなたが正しいトラックにいることを確信することはできませんので、"],[56.049,63.35,"私はお互いに競争する世界の周りに数十のそのようなプロジェクトがあったことを望む。"],[63.35,65.54,"競争と比較による進捗状況"]],"MP4/07.2 CYC Learn Mach2.mp4":[[0.05,10.365,"CYCが機能するか、そこで働く方法は、知識をいくつか入れて、誰かに質問をし、それを答えることができない場合、"],[10.365,17.05,"あなたは言う、あ、よく、それは指の磨くか何かについて十分に知りません。"],[17.05,24.05,"そして、あなたがそれについて考えることができる限りそれを言うと、それはよく、なぜ人々はそれを好きですか?"],[24.05,30.161,"そして、あなたが言う必要があります, ライクについての一般的な感覚の知識の構築を開始し、"],[30.161,35.578,"どのような人が好きです, そして、彼らはすべての種の小さな洞窟や洞窟に取得し、"],[35.578,39.05,"誰もが誰も書いていないことを知っている物事の驚き."],[39.05,49.05,"ということで、最終的には、何かがわからないという質問をするのは難しいと願っているのだが、まだ近くにはなかった。"]],"MP4/07.5 Skinner & Me.mp4":[[0.53,1.919,"素敵な男でした。"],[1.919,7.648,"私はウィザード電子だったので、自動回路、クリップリード、スイッチ、"],[7.648,13.377,"および物事の助けを借りてラボの周りにぶら下げるために使用されます。"],[13.377,23.62,"実際、私は今まで彼と心理学を議論したと思いますが、これは私がとにかく考えたもののかなり良いモデルを持っていたからです。"],[23.62,25.53,"多分私は間違っていた."]],"MP4/10.4 Papert's Principle.mp4":[[0.14,8.0,"ペーパートの原則は、人々が意図的に適用することを検討できる確かに何かです。"],[8.0,11.611,"いつも心の中で働くのは間違いない。"],[11.611,19.471,"アイデアは、特定の仕事を行うための2つの異なる方法があり、それらが競合し、"],[19.471,31.58,"問題の解決の2つの異なる方法が一度にもっとまたは少ないことを思い浮かべれば、彼らはそれを解決することはできません、"],[31.58,36.318,"見てみると、よく、この方法に誤って何かあります。"],[36.318,40.858,"私は非常に良いか、決定的ではない解決策を得る。"],[40.858,45.793,"それぞれの利点と欠点を持っていると主張しています。"],[45.793,50.135,"それでは、少し違った方法で見ていきましょう。"],[50.135,60.597,"別の代理店または別の競合他社に電話し、これらの問題がないこの対処方法を持っているかどうかを見てみましょう。"],[60.597,64.94,"そのため、完璧な解決策が見つからない場合は、"],[64.94,69.0,"別の方法で問題を見ている瞬間を与え、多分あなたははるかに良い何かを得るでしょう。"]],"MP4/14.5 Lateral thinking.mp4":[[0.27,7.406,"まだまだあまり知らないので、周りの人達に考えることは難しいですから、"],[7.406,17.27,"より良くて賢く考える人達を教えることができると思いますが、知らないからまだやってはいけません。"],[18.27,25.149,"あなたは、例えば、不眠を得るために人々を教えることができます, 例えば, そして、"],[25.149,31.022,"人々がよりよく考えるのを助けるの非常に尊敬の職業があります, しかし、"],[31.022,40.921,"これら, 例えば, 脳や横の思考, エドワードデュボノは、ほとんどの人が立ち往生する問題を解決する方法に関する非常に素"],[40.921,43.27,"晴らしい本の束を書きました."],[44.27,54.545,"そして、彼は、本の中で9つの点のパズルのように、これらの素敵な小さな問題のそれぞれを取り、彼はどこかに議論し、"],[54.545,61.27,"あなたが立ち往生したら、あなたは、仮定を調べ、それらを変更しようとする。"],[62.27,71.27,"そこで、少し学ぶことができますが、問題は、100年でこれについて途方もない楽観的だと思っています。"],[71.27,78.039,"私たちが脳についてもっと知ったとき、そして個々の人の心がどのように機能するかを知るとき、"],[78.039,86.962,"あなたは非常に迅速に物事をデバッグし、非常に迅速に物事を学ぶことができますが、今、私たちはこの初めにいます、しかし、"],[86.962,91.732,"我々はまだこれらの理論を使用する方法を知っているだけでなく、。"],[91.732,93.27,"十分ではありません。"]],"MP4/15.8 Long Term Memory.mp4":[[1.42,5.193,"長期のメモリを作るのが好きです。"],[5.193,7.551,"しばらくかかります。"],[7.551,16.747,"誰かが事故で頭に当たると、彼らは外傷直前に起こった事のすべての記憶を失います。"],[16.747,25.0,"しかし、その半時間で何が起こるか、それが何であるかは知られていません。"],[25.0,28.537,"そして、私は何が起こるかです。"],[28.537,30.896,"犬の訓練みたいです。"],[30.896,35.14,"短期間のメモリはバグを覚えています。"],[35.14,39.925,"その一時的、大規模、高速、高価なKラインで物事の束。"],[39.925,43.974,"彼らは多くの細胞を含むので、彼らは高価です。"],[43.974,52.993,"その後、脳のいくつかの部分は、それが中にある小さな臓器であるヒポカンパスであると考えられています、"],[52.993,57.778,"詰め物でいっぱいではないいくつかの領域を見つけます。"],[57.778,65.14,"何が起こるかは、それが言うことの並べ替えであるということです, これを行います."],[65.14,69.229,"訓練しようとしている脳組織の部分は何かまたは他のものを行います。"],[69.229,73.829,"そして、ヒポカンパスは言う、よく、いいえ、それはかなり右ではありません。"],[73.829,77.662,"もう一度試してみてくださいが、これを変更するかもしれません。"],[77.662,84.434,"そして、脳の短期的な部分が同じことをするために脳内の長期記憶の一部を訓練するために半分の時間がかかります。"],[84.434,87.118,"ということで、何が起きているかと思います。"],[87.118,91.207,"あなたが犬を訓練している場合, あなたはおそらく正しいことをし、"],[91.207,95.04,"それを開示するための100回それを報酬しなければなりません."],[95.14,98.322,"間違ったことを行うと100回。"],[98.322,102.14,"その半時間で起きていると思うんです。"]],"MP4/15.8 Memory Take 1.mp4":[[3.63,10.898,"誰もが1種類以上の記憶があることを知っています。"],[10.898,15.44,"メモリは1種類以上ありますか?"],[15.44,19.68,"お問い合わせ 記憶できない。"]],"MP4/15.8 Short Term Memory.mp4":[[2.93,7.53,"短期間の記憶には、非常に強力なハードウェアがあると思います。"],[7.53,14.69,"広いKラインと呼ばれるこれらのものは、ほぼどこでも到達神経線の束のように、"],[14.69,21.15,"特定の記憶に関与している脳の部分に。"],[21.15,23.49,"スナップショットを一種のものにします。"],[23.49,29.17,"つまり、脳細胞が発砲するたびに一時的に付着するこれらの小さな繊維があります。"],[29.17,31.01,"瞬間に。"],[31.01,38.81,"操作すると、K-line が少し後に作動すると、たくさんのアクティブ化が出来ます。"],[38.81,42.41,"その特定の活動中に働いていた脳細胞。"],[42.41,48.27,"そして、あなたは、あなたがしばらく前にいた他の状態に戻ってきたので、あなたは並べ替えです。"],[48.27,50.25,"とはいえ、いくつかしか持っていないと思います。"],[50.25,56.77,"ジョージ・ミラーがマジックナンバー7プラスまたはマイナス2と呼ばれる有名な現象があります。"],[56.81,66.89,"それはあなたが非常に明確に物事の数のその並べ替えの追跡を保つことができることを示唆しています"],[66.89,69.89,"考えながら、いつでもどこでも。"],[69.89,70.89,"数字7とは?"],[70.89,71.89,"誰も知らない。"],[71.89,79.57,"しかし、脳内では、枝の多くの人口が分かっていると私は疑っています。"],[79.57,83.57,"これらの一時的なKラインに使用するセル。"]],"MP4/15.8 Two Kinds of Memory.mp4":[[3.28,7.299,"記憶の2種類以上あることを誰もが知っている。"],[7.299,14.059,"ちょうど起こったことについてたくさん覚えることができる短期記憶があります。"],[14.059,22.28,"そして、あなたが長い間起こったことの多くについて少し覚えることができる長期記憶があります。"]],"MP4/16.1 Culture Changing.mp4":[[1.55,8.908,"まあ、機械が尊重できるという考えに、その文化が向き合っていると思います。"],[8.908,19.127,"それは確かに科学小説の本や作家が機械のキャラクターを開発する映画のシリーズであり、それぞれ人間です。"],[19.127,26.689,"しかし、通常、その中に冗談があり、物事は一つのアイデアしか持っていません。"],[26.689,31.39,"そしてターミネーター映画はテーマに基づいている"],[31.39,37.367,"はい、このことは非常にスマートな機械ですが、それは単一の目的だけを持っています。"],[37.367,44.39,"そして、この目的を達成することは非常に賢くなっているが、人としてそれと間違って何かがあります。"]],"MP4/16.1 Emotions.mp4":[[0.0,5.995,"人々を怖がらせる別の主題だから、感情について話しましょう。"],[5.995,14.264,"考える機械を作ることについて話したら、人々は言うまでもなく準備が整っているので、"],[14.264,19.226,"機械の理由を作ることができることを理解できます。"],[19.226,21.913,"これは単なるロジックです。"],[21.913,27.081,"しかし、どのようにして感情を持つことができますか?"],[27.081,28.735,"おもしろいです。"],[28.735,33.49,"しかし、これらの人々は実際に嘘をついています。"],[33.49,40.612,"一定の意味で、機械の理由を作ることができる方法が見えないからです。"],[40.612,41.812,"いいえ。"],[41.812,53.035,"人工知能の研究者は、普通の常識を検討する理由のほとんどの種類を行うために、コンピュータを取得できません。"],[53.035,63.49,"そのため、思考がかなり直進していると思いますが、感情は信じられないほど曖昧で微妙で理解しにくいです。"],[63.49,66.847,"マシンの対応が不可能であること。"],[66.847,69.154,"反対側だと思ってます。"],[69.154,72.091,"考えることは非常に困難です。"],[72.091,83.42,"動物は、例えば、思考、推論、解決、トリッキーな問題を呼び出すことの重要な範囲に、それを行うことができません。"],[83.42,90.763,"それでも、感情を考慮すると、動物は私たちがいるように、とても良いです。"],[90.763,93.49,"多分良い、場合によっては。"],[93.49,98.945,"彼らは人、特徴的、飢餓、そしてセクシュアなどよりも怒っている。"],[98.945,100.881,"まあ、感情は何ですか?"],[100.881,105.28,"なぜ彼らが何であるかを説明するのが難しいのですか?"],[105.28,110.207,"そういうわけで、とてもシンプルで、言うまでもないんです。"],[110.207,116.19,"それぞれの感情、それぞれの基本感情は、単なる考え方の異なる方法です。"]],"MP4/16.3 ShadowDog.moov.mp4":[],"MP4/17.1 Learn By Trying.mp4":[[0.34,2.286,"物事を試さずに学ぶことはできません。"],[2.286,4.34,"それらはすべての仕事ことができません。"]],"MP4/18.1  In Real Life.mp4":[[0.0,7.709,"その点は、実際の生活の中で、あなたはいつも何か新しいものを見て、あなたが言う必要があります、"],[7.709,10.894,"これは私を思い出させるものは何ですか?"],[10.894,15.084,"以前に対処してきたこの状況はどのような状況ですか?"],[15.084,23.296,"そして、よくある意味の推論のために、それはマッチングであり、あなたが重要な状況を記述する方法です。"],[23.296,26.648,"ロジックは説明が修正されると仮定します。"],[26.648,30.0,"では、状況やオブジェクトの世界ではない。"],[30.0,35.06,"記号のシーケンスで提示し、ロジックはそれらと何をするかを教えてくれます。"]],"MP4/18.4  Logic is only for Math.mp4":[[0.0,6.568,"LOGICを使うことができるという考えについて、非常に独特のものなのです。"],[6.568,12.071,"そこで、どこまでもわからないんですが、これは私には明らかです。"],[12.071,13.669,"参照してください。"],[13.669,24.142,"LOGIC to meは、すべてのケース、X、またはXの少なくとも1つのケースにある特定の単語だけで作られた文章を持っ"],[24.142,26.982,"ている場合に行う理由の一種です。"],[26.982,30.0,"そして、それは、通常、言葉がない、"],[30.0,35.48,"X など、数学以外のものには、LOGIC が表示されない。"]],"MP4/18.4 Logic Doesn't Work.mp4":[[0.0,9.662,"あまり前に正確な状況を見たことがない限り、論理は機能しません。"],[9.662,24.0,"つまり、ロジックの条件は、特定の条件X、y、zが完全に満たしている場合でなければなりません。"],[24.0,32.0,"そして、この新しい状況を前に見たことがないので、論理的な原則を持っているようなことはまったくありません。"]],"MP4/18.8 Math Alive 3.mp4":[[0.0,3.019,"別のことは数学で間違っています。"],[3.019,13.962,"昔から高校に通じていたのは、まだ数学を作っていたんですが、毎日、新しい理論と新しい発見の雑誌があるということでした。"],[13.962,19.623,"そのため、数学は他のすべてのものとは異なる考え方を育てます。"],[19.623,21.132,"何も起こらない。"],[21.132,23.396,"それはすべての死者です。"],[23.396,26.415,"そしてそれは真実ではありません。"],[26.415,30.0,"しかし、メディアの仕組みや国道のせいで"],[30.0,39.386,"人体が数学で何かを発見したならば、文化作品は、我々は確かにそれがほとんどすぐに追いつくことがわかります。"],[39.386,44.44,"数学的な思考について何か猥褻やタブーがあるのだからです。"]],"MP4/18.8 Math Alive.mp4":[[1.81,4.829,"別のことは数学で間違っています。"],[4.829,15.772,"昔から高校に通じていたのは、まだ数学を作っていたんですが、毎日、新しい理論と新しい発見の雑誌があるということでした。"],[15.772,21.433,"そのため、数学は他のすべてのものとは異なる考え方を育てます。"],[21.433,22.942,"何も起こらない。"],[22.942,25.206,"それはすべての死者です。"],[25.206,28.225,"そしてそれは真実ではありません。"],[28.225,31.81,"しかし、メディアの仕組みや方法のせいで"],[31.81,37.41,"人が数学で何かを発見したならば、文化作品、私たちは確かにそれが小屋を見ている"],[37.41,38.984,"ほぼすぐに。"],[38.984,46.33,"数学的な思考について何か猥褻やタブーがあるのだからです。"]],"MP4/18.8 No Math Words.mp4":[[1.81,12.802,"まあ、この文化の数学を学ぶ子供たちの問題は、私たちがそれに非常に奇妙な態度を持っていることです。"],[12.802,15.779,"数学的な言葉はありません。"],[15.779,27.001,"学校の他の科目を見れば、子供は歴史や言語や社会的な研究や地理のあらゆる点で毎日ダース語を学びます。"],[27.001,31.81,"子供がいる時間によって、あなたは知っている"],[31.81,38.321,"学校の12年間を通して、彼らはおそらく各科目で千の言葉のカップルを知っている。"],[38.321,42.829,"それに関与するすべての人や、すべてのオブジェクトなど。"],[42.829,49.006,"数学では、子供は、あなたが追加を使用する状況の適応性を知らないでください。"],[49.006,58.855,"これらは、そのように追加、減算、ジャンクを学びますが、それらが主題について考えることを聞かせてくれる言葉は学びません。"],[58.855,63.53,"誰にも話せるのではなく、孤立した料理にいるのが好きです。"]],"MP4/19.10 Computer Vision 1.mp4":[[2.38,12.982,"今日は世界中を行くと、コンピューターをどこからでも見ようとするラボラトリーが見つけられますが、大きな大学では、"],[12.982,18.38,"コンピュータービジョンシステムが機能するのが大企業です。"],[18.38,27.022,"そして、時折工場に入ると、建設プラットフォームを見ているテレビカメラがあるシステムが見え、マシンは、"],[27.022,32.38,"すべてのネジがこのカバーに入れられていることを認識しています。"],[32.38,39.393,"しかし、1993年にコンピュータを見つけることができる場所はありません。"],[39.393,47.38,"部屋の周りを見て、人がいて、椅子があり、光があり、電話があり、書籍の棚があります。"],[47.38,60.703,"つまり、普通の物体、犬、猫、車、衣類の種類を認識できるコンピュータビジョンシステムが3〜4歳で認識できるわけではありま"],[60.703,61.38,"せん。"]],"MP4/19.4 Apple Memory.mp4":[[4.94,7.881,"まあ、リンゴだと伝えられます。"],[7.881,13.175,"リンゴを望んでいたので、それに到達する必要があります。"],[13.175,21.215,"ブロックビルディングのエピソードでは、どこにあるのか分かっていう必要がありました。"],[21.215,28.665,"まあ、そこを見ていると、網膜に直接映し出されるので、その方向を知っています。"],[28.665,31.411,"しかし、その距離を知るには?"],[31.411,34.94,"まあ、何十もの異なる方法があります。"],[34.94,39.171,"一番簡単な方法は、メモリを使用することです。"],[39.171,44.171,"見てみると、腕の長さのヒストウッドと同じサイズです。"],[44.171,50.325,"しかし、私はリンゴが拳のサイズについてであることを知っています。"],[50.325,54.555,"もちろん、さくらんぼだったら、まつげになる。"],[54.555,64.94,"しかし、私は、そのサイズと形状、そして質感を認識し、私の記憶を使用しているので、それを拾う問題はありません。"],[64.94,76.19,"または私の心の中で、サイズと形状をマッチングしたり、色や形状や記憶の他の特徴と一致したり、サイズを見上げる。"],[76.19,78.69,"リングを閉じる操作です。"],[78.69,84.94,"そして、それがそれについてあるべきであることを知っています。"]],"MP4/20.8 K-Lines etc..mp4":[[0.59,8.983,"マインドの社会の後半の章のポイントは、知識が脳内で表現することができる方法を提案することです。"],[8.983,19.34,"そして、私の理論は、Kライン、Y-Kラインなどのほとんどのものが、Kラインが他の多くの脳細胞を束ねる方法であるため、"],[19.34,24.161,"ニューラルネットの低レベルにダウンされていることです。"],[24.161,30.59,"今、フレームは、様々な回路に取り付けられた小さなKラインの組み立てです。"],[30.59,38.759,"あなたが個々の細胞について話していないニューラルネットの次のレベル, しかし、シェルの小さな構造バンドル. そして、"],[38.759,43.125,"トランスフレームはセマンティックネットワークと軌跡のペアです。"],[43.125,46.365,"これは、メアリーがカイトを持っている状況です。"],[46.365,48.336,"それは手段を与えるものです。"],[48.336,55.942,"そして、少し後に彼女はジャックがカイトを持っている第二のシーンを生成するアクションを実行しようとしています。"],[55.942,60.59,"まあ、これらの記述の行動のためにトランスフレームは非常に重要です。"],[60.59,63.94,"課題を解決する方法です。"]],"MP4/20.8 Neural Net A.mp4":[],"MP4/20.8 Neural Net ABC.mp4":[],"MP4/20.8 Neural Net B.mp4":[],"MP4/20.8 Neural Net C.mp4":[],"MP4/20.9.1 Three Layer Neural Net.mp4":[],"MP4/20.9.2 Learning Neural Net.mp4":[],"MP4/21.3 Dog catches Ball.mp4":[],"MP4/22.3 De-specialize.mp4":[[1.26,5.209,"周りのブロックを自分の心で動かせることは本当に信じられないし、もしあなたができるならば、"],[5.209,8.26,"テーブルの上にそれらを移動するよりも、何か良いものではないでしょう。"],[8.26,14.022,"そのため、周りの物の移動のこの原始的なスケールを処理するためには、"],[14.022,19.26,"あなたの心のスクリプトを処理することができる必要があります。"],[19.26,26.245,"そして、このスクリプトを考慮するつもりですが、このスクリプトはブロックではなく、"],[26.245,30.61,"これは異なる側面を持つ他の何かについてありました。"],[30.61,33.571,"子どもが何を知っていますか?"],[33.571,41.82,"犬が車よりも小さく、車よりも家が大きくなっているのを知っているかもしれません。"],[41.82,49.133,"そのため、抽象的な推論のように見えることは、実際にはケースベースの推論であり、"],[49.133,59.82,"子供はサイズで行う必要がある何かを覚えているところ、さまざまな方法で表現されている、心の異なる部分で表されている。"]],"MP4/24.4 Frames Replace Logic.mp4":[[0.82,10.04,"ああ、デフォルトのフレームは、フレームのアイデアは、物事を論理的に見えるようにすることができます"],[10.04,13.051,"正しい仮定をすることによって。"],[13.051,16.866,"何かわからない場合は、いつも通りです。"],[16.866,18.07,"お問い合わせ"],[18.07,21.988,"確かにそれは、ロジックのように何かを取得する方法です。"],[21.988,24.164,"これはそれほど硬くありません。"],[24.164,25.47,"あなたが持っている"],[25.47,29.66,"今のところすべてのことを受け入れ、間違いを犯します。"],[29.66,31.11,"ロジックで働いた人"],[31.11,34.123,"間違いを犯さないという目標があります。"],[34.123,35.55,"結果は何もしない。"]],"MP4/24.7 Picture Frames.mp4":[[0.46,6.012,"想像する最も簡単なことは、頭のどこかにあるブロックについて考えると、"],[6.012,14.176,"脳の周りを浮かび上するブロックがいくつかありますし、問題は、ここのブロックとブロックを想像して、今、"],[14.176,21.523,"私の精神的な世界で仮定すると、私はこのブロックがここに動き回っていることを想像しています。"],[21.523,22.723,"何が起こるか?"],[22.723,26.315,"まあ、ちょっとした音を聴くと期待しています。"],[26.315,27.515,"あります。"],[27.515,31.81,"そこで、私は、ブロックを思い浮かべるのだと確信しています。"],[31.81,34.464,"ここはここのところにあり、そこまでです。"],[34.464,35.664,"わかりました。"],[35.664,40.308,"まあ、あなたは私に信じる必要はありませんが、それは真実ではありません。"],[40.308,44.15,"頭の中のブロックに似ているものがリモートであるとは信じません。"]],"MP4/25.1 Cube Animation.mp4":[],"MP4/25.2a Bounding Box.mp4":[],"MP4/25.3 Nine Locations.mp4":[],"MP4/25.6 Scott Fahlman Thesis.mp4":[[0.43,6.521,"スコット・ファルマンは、この問題について非常に多くのマスターの論文を書きました。"],[6.521,8.806,"この構造を構築したいとします。"],[8.806,10.786,"片手でロボットを持ちます。"],[10.786,18.857,"あなたがそれを明らかな方法で構築した場合、それはあなたが底から始める必要があることを理解した後であっても、"],[18.857,22.664,"それはうまくいかないので、それは素晴らしいでした。"],[22.664,29.06,"そして、スコットは、先を計画し、多くの異なる可能性を検討したプログラムを書きました."],[29.06,34.66,"そして、ついにこのことをやってから解決しました。"],[34.66,35.86,"オプス。"],[35.86,37.26,"できません。"],[37.26,44.493,"こうして、ここをここに置くと、ここをここに置くことになります。"],[44.493,47.76,"そして、これを取り去ります。"],[47.76,50.06,"とても誇りに思います。"],[50.06,53.06,"しかし、私が知っている他に何もしなかったことはない。"]],"MP4/25.6 Terry Winograd Thesis.mp4":[[0.0,8.986,"あなたが言うことができます, Terryの考えの赤いブロックの横にあるブロックによってサポートされている最大の緑のブロ"],[8.986,9.9,"ックを選ぶ."],[9.9,20.5,"文章は様々な種類のアイデアをトリガーし、その一部は文構造について、その一部は内容についてです。"],[20.5,29.9,"文章がピックで始まると、何かを選ぶか、何かを持ち上げるかを選ぶか、そしてその辞書でその選択に来るとすぐに、"],[30.9,37.9,"また、単語を調べて差を伝えることができるというルールがあります。"],[37.9,43.9,"近くに単語が上がっていると、すぐにはなくても、おそらくリフトです。"],[43.9,48.9,"しかし、あきらめないと、一番好きなものを選ぶのが好きでしょう。"],[48.9,58.9,"ほぼ半数の言語学の世界をパラリズした構文とセマンティクスの区別をしなかった。"]],"MP4/26.1 Basic Mental Operations.mp4":[[1.84,9.521,"そこで、私が見ることができる限り、言語に共通しているもの、そして私たちはすべての言語の構文で見ているもの、"],[9.521,11.84,"言語ではほとんど関係ありません。"],[11.84,18.71,"彼らはちょうど基本的な精神的な操作です, どこに, あなたは1つのメモリを取得したときに, あなたは別の1で構築してい"],[18.71,20.34,"る構造にそれを添付する方法?"],[20.34,26.89,"つまり、他の人に話しかけるとき、私たちは、ある特定の k ラインを引き出す、特定のフレームを取り出し、"],[26.89,34.34,"短期間のメモリにそれを得る、または少なくともそれにポインタを出す、という手がかりであるコンテンツ言葉を持っています。"],[34.34,43.746,"そして、私たちは文法の単語や、単語などの関数の単語があり、文章、ジョンが好きのキット、"],[43.746,48.34,"メリー好きの書籍に接続することができます。"],[48.34,51.807,"それは大きな長い文章です。"],[51.807,60.34,"言葉は、新しい構造を作り、これらの二つの他の物事の共同主張です。"],[60.34,70.808,"そこで、私は言語に関する書籍を見ていないこと、それはアイデアの表現を持っている人について話していると私は私が悩んでいる"],[70.808,71.34,"もの、"],[71.34,72.571,"他人に伝えたい。"],[72.571,75.032,"構造体を取得する必要があります。"],[75.032,81.34,", それらの名前を見つける, それらを接続するための文法的なトリックを見つけます,"],[81.34,89.34,"その後、その結果を言って、他の人がそのように何かを再構築するために何かを引き起こしていると言う。"],[89.34,95.34,"今、この理論を持っていると、あなたはpronounsのような奇妙なことを説明することができます。"],[95.34,99.917,"ジョン、メアリーは、ジャック・ザ・カイトを与えた。"],[99.917,102.481,"彼が望むことを願っています。"],[102.481,108.34,"子どもの本だけに書かれているのは、子供が読むのが難しくなります。"],[108.34,114.34,"とはいえ、メアリーはジャック・ザ・カイチェに与えた、メアリーは、ジャックがそれを望むことを願っています。"],[114.34,117.34,"普通の人がその第二のメアリーに来るとき、彼らは言う、"],[117.34,118.809,"つまり、適切な名前です。"],[118.809,120.156,"適切な名前は何ですか?"],[120.156,123.34,"適切な名前は、新しいオブジェクトを作成することです。"],[123.34,131.34,"文法的な言語、通常の言語の正しい指示は、言い回すpronounを使うことです、"],[131.34,138.54,"新しいオブジェクト全体でメモリを検索し、短期メモリを検索しません。"],[138.54,143.34,"言い換えれば、名詞と名詞の違いは名詞の点です"],[143.34,157.34,"通常は長期記憶に、pronouns は短期記憶を指すので、これは自然に言語を発明するような基本的な区別です。"],[157.34,167.816,"詩的または省略された、または何かだからではなく、それはリスナーの心に多くのより明確に指示を与えるので、操作は、"],[167.816,169.34,"次のものを行う。"]],"MP4/26.1 What Am I Thinking_.mp4":[[2.61,6.126,"科学者や学者の学習言語の多く。"],[6.126,19.721,"言語に関する本がいっぱいある部屋はありますが、言語の使い方を説明しようとする鋭く、明確で簡単な理論は見ていませんか?"],[19.721,23.941,"人はどのように話して聞いていますか?"],[23.941,29.332,"たとえば、文法に関する書籍をご覧いただけます。"],[29.332,34.02,"過去50年間に多くのものを記述しています"],[34.02,43.02,"たとえば、単語や文の文字列を決定するために、マシンを許可するルール。"],[43.02,48.163,"人が非公式に話したときには、文を使わなくても気にしない。"],[48.163,52.02,"ちょうど2回はポイントを作ると言いました。"],[52.02,56.909,"許可する文法ルールがないため、拒否されます。"],[56.909,60.02,"そこで理想のものがあります。"],[60.02,66.395,"どこから来るのかはわかりませんが、ここに私の理論です。"],[66.395,77.02,"メリーがジャックにカイトを与えたような本の中でそれらの文章の1つを取るか、そのように何か."],[77.02,84.02,"と言いましたが、私は入って来て、言うと、メアリーは、あなたの反応が何であるか、ジャックをカイトを与えましたか?"],[84.02,89.02,"聞いたことがない人々について話しているこのナットは誰ですか?"],[89.02,93.02,"とはいえ、最初から始める文章の考え方に誤って何か。"],[93.02,94.951,"私は本当に何をしていますか?"],[94.951,101.02,"メアリーがジャック・カイトを与えられたとき、それは言語の例を見つけることの文脈にあった。"],[101.02,106.368,"そこで、私はあなたに話している、読者、そして我々は主題が何であるかを知っています、"],[106.368,110.02,"そして今私はあなたの心の特定の構造を置くことを望みます。"],[110.02,115.02,"言葉は、同じことを考えてみることです。"]],"MP4/26.5 Story Micro World.mp4":[[0.0,3.287,"よく、全く違う種類があります。"],[3.287,15.998,"これは、人についての簡単な子供の物語の一種であり、Yaleのロジャー・シャンクの研究室によって行われた一定の量です。"],[15.998,24.545,"誰が何かを所有しているか、他の人から何かを得る方法について何かを研究しました。"],[24.545,33.75,"しかし、それは多くの常識を知っていたので、それはmessierマイクロの世界でした。"]],"MP4/27.5 Jokes are Sinister.mp4":[[1.74,10.06,"何らかの理由で、人々は幸福や光の心や良いユーモアで行うことがおかしいと思うが、"],[10.06,17.74,"彼らは良いユーモアのようなものが非常に罪人であることを理解していません。"],[17.74,24.74,"笑い、気持ちが良くなると、何かを成し遂げていると思うから、問題が消えていると何が起こったのか。"],[24.74,31.45,"何かを理解していると思いますが、センサーがインストールされているので、このことを改めて考えてみませんか。"],[31.45,32.74,"問題ではありません。"],[32.74,39.74,"そのため、ユーモアがネガティブな感情であることは、歴史の人々のほんの一握りだけを認識しています。"],[39.74,45.48,"チャールズ・ダーウィンはこれを認め、ユーモアは、敵ではない人々を説得することです。"],[45.48,51.08,"そして、少なくとも抵抗なしでそれらを叫ぶためにそれらを引き裂くことができるまで、"],[51.08,53.74,"あなたが近づいて近づくことができます。"],[53.74,59.74,"そのため、難易度の高い人達と良好な自然結束を形成することが非常に危険なことです。"],[59.74,71.03,"彼らはあなたが得ることができる素晴らしいスキルを持っていないので、彼らは通常、とにかく価値がないです。"]],"MP4/27.7 All Right Pages.mp4":[[0.59,4.394,"お問い合わせ 違うものを使うので。"],[4.394,7.751,"この本を想像してみてください。"],[7.751,12.898,"今、この方法に行くと、テキストに歩いているの?"],[12.898,18.269,"右ではなく、テキストの前で歩く必要はありません。"],[18.269,20.954,"まあ、多分あなたがする。"],[20.954,27.22,"お問い合わせ えええ、それは、すべての正しいページです。"],[27.22,29.01,"おもしろいです。"]],"MP4/30.0 Child Learning Mach.mp4":[[0.14,13.223,"もう一つの方法は、子供のように始まり、物事を試し、書籍を読んで、砂とブロックで遊ぶ学習マシンを作ることです。"],[13.223,18.553,"しかし、何らかの理由で、誰がそれをやらない。"],[18.553,26.064,"そして、その1つの理由は、彼らがどのようにわからないことです。"],[26.064,29.94,"別の理由は、人工知能の研究者は、"],[30.94,45.377,"ほとんどは、あなたが動作するべきものの基準を持っている小さなサブディレクトリで暗黙. そして、"],[45.377,57.05,"特定の種類の紙を書いたり、数学的分析や言語の構文や何かを少し証明したいです。"],[57.05,64.05,"また、大規模成長系のオープンエンド建設をしたい人には、サポートはありません。"]],"MP4/30.0 Learning Child Mach Audio.mp4":[[0.0,12.885,"しかし、新生の乳幼児は、誰もまだ非常に良い考えを持っていない多くの機械を持っています, あなたはハメのような英語の哲学"],[12.885,20.748,"を見ていれば、, またはパブロフ, ロシアの心理学者である, あなたは、"],[20.748,32.104,"乳児が比較的単純である学習機械であることを言うしようとする試みがわかります, そしてそれは大人と異なり、"],[32.104,35.38,"ちょうど十分なことを知らない."],[35.38,38.909,"そういう理論がうまくいくとは思いません。"],[38.909,45.792,"乳幼児が生まれたとき、その脳の部分はすでにフレームを作るように設定されており、"],[45.792,54.439,"他の部分はすべてフレームのペアの違いを見て、それらのトランスフレームを作るために設定されています。"],[54.439,62.38,"そして、スクリプトのような一時的なシーケンスを格納するように設計された他の部分があります。"],[62.38,65.38,"そして、そうしたネットがあります。"],[65.38,75.38,"その種類のウィンストンは、特定の秩序、非常に自由な形態で物事の関係である彼のアーチのために開発され、"],[75.38,86.38,"そして全く意味のない要素間の接続であるニューラルネットワークがあり、事実上単に数値リンクの並べ替えがあります。"],[86.38,94.38,"そして、私は1年以内に赤ちゃんの脳の異なる部分が成熟して並べ替えることを賭けます"],[95.38,104.477,"トランスフレーム、スクリプト、ソマチックネット、生産システム、その他3つまたは4つ専用のマシンを作るので、"],[104.477,107.223,"どこから始めるべきかわからない。"],[107.223,112.373,"マシンのような子供を作るために私が見た試みのすべては、言う、"],[112.373,118.38,"多分これはピゲットのスキーマのような何かを作ることの1つの考え、または"],[119.38,126.431,"ニューエルズ、サイモンの生産規則、または特定の種類のニューラルネット、または特定の種類のセマンティックネット、"],[126.431,129.38,"または特定の種類のフィンライトステートマシン。"],[129.38,133.084,"私が見た研究のそれぞれは、そのような考えを1つとって言っています。"],[133.084,139.033,"多分、私たちはそれで赤ちゃんを作ることができ、それは何かを学ぶでしょう、そして、彼らはすべて少し学んだし、"],[139.033,140.38,"フラットアウトしました。"]],"MP4/6.6 Signals.mp4":[],"MP4/Chair.mp4":[],"MP4/Jump.mp4":[[7.63,10.63,"お問い合わせ"]],"MP4/L.R. Basketball.mp4":[[0.3,3.675,"はい、それは本物のラリーバードです。"],[3.675,9.3,"彼は生きていたときにそれを署名しているので、人々は尋ねます。"]],"MP4/L.R. Blue Missile.mp4":[[1.2,4.596,"それは余剰テストミサイルです。"],[4.596,6.633,"マニュアルですか?"],[6.633,11.161,"Thing の操作マニュアルがあります。"],[11.161,11.84,"シップ"],[11.84,15.463,"敵の使用を防止するために、ベントストレージと破壊。"],[15.463,21.84,"お問い合わせ 私は実際にこの手順をまだ実行していませんが、その日の1つに近づくでしょう。"]],"MP4/L.R. Confocal Microscope.mp4":[[0.5,10.179,"まあ、これは私が1955年頃に建てられた初のコンフォーカルスキャニング顕微鏡でした。"],[10.179,18.246,"その時、神経系がどのように機能するかを調べることは非常に不安でしたし、"],[18.246,30.46,"コルテックスの脳の接続の良好な写真はありませんでしたが、非常に厚い光学スライドを調べる方法を見つけました。"],[30.5,37.721,"あなたが電子顕微鏡のためにしなければならないので、あなたはそれを薄くスライスするのではなく、"],[37.721,44.471,"あなたはかなり厚いスライスを全ミリメートルを取ることができ、そしてそれが働いた方法は、"],[44.471,53.733,"スライドの真ん中にどこかで光の非常に鋭いポイントを集中し、そして反対側の顕微鏡は本当にちょうど2つの顕微鏡をバックバッ"],[53.733,57.03,"クバックバックバックに、光の量を測定する。"],[57.03,60.153,"それからスライドは機械的にスキャンされました。"],[60.153,68.03,"1つの磁石はここにスライドを約ミリメートル動かし、この他の磁石はここにスライドを前後に移動し、ミリメートルについて。"],[68.03,78.355,"四角ミリメートルをスキャンし、ミリメートルあたり約4,000ラインの解像度を得ることができるので、物事は、"],[78.355,83.03,"通常の顕微鏡よりもかなり良い解像度を持っていた。"],[83.03,87.744,"この仕事をするためには、物事を通して十分な光を得るために巨大なカーボンアークが必要です。"],[87.744,89.03,"レーザーを使っています。"],[89.03,98.31,"そして、写真を見るためには、長い永続性の古いレーダー管を持っている必要があります、そしてそれはイメージをスキャンし、"],[98.31,101.03,"全体像を見るために数分かかります。"],[101.03,104.293,"もちろん、コンピューターを使っています。"],[104.293,111.31,"そこで、このガジェットは、関心のある人にとって、世代も早い時期だったのを恐れています。"],[111.31,115.155,"周りの機器が全て揃っていませんでした。"],[115.155,124.06,"そして、1988年頃は、普通の顕微鏡の上に収まる小さなものを作り、PCに接続できるため、"],[124.06,128.31,"焦点スキャン顕微鏡が再び人気になりました。"]],"MP4/L.R. Dan and Gene.mp4":[[1.46,8.152,"遺伝子のロデンベリーとスタートレックのクルー、新世代です。"],[8.152,12.075,"そこにはダン・キュールがあります。"],[12.075,18.075,"ダン・キュールは、誰もが知っている空間愛好家でした。"],[18.075,28.229,"このイベントは、片側にスター・トレックと、メルキュリー7の宇宙飛行士がいる彼の家でした。"],[28.229,31.46,"素晴らしいパーティーでした。"],[31.46,42.108,"背の高いストーリーがたくさんあり、Dan QuailがStar Trekが本物ではないことを理解しているかどうかはわか"],[42.108,47.884,"りませんが、実際にはこの機会に非常にスマートな外交的な人でした。"],[47.884,52.396,"Gene Roddenberryは古い友人でした。"],[52.396,54.201,"去年亡くなりました。"],[54.201,61.42,"テレビに思いを馳せたものだけを紹介した人だけだったと感じたので、みんなお見逃し。"],[61.42,68.926,"非常に思慮深い, しかし、公共が示されているすべての他の物語と比較して, 少なくとも各スタートレックのエピソードは、"],[68.926,72.42,"我々はここに考えているいくつかのアイデアを持っていた."]],"MP4/L.R. Four Clocks.mp4":[[0.62,9.447,"私たちの研究室のディレクターは、オフィスの壁に4つの時計を持っているので、彼らは本当に非常にコスモポリタン、東京、"],[9.447,18.12,"ローマ、ベルモント・ブルックリン、ケンブリッジ、そしてマーブルヘッド、もちろんここで同じタイムゾーンで古いです。"]],"MP4/L.R. Gloria and Emperor.mp4":[[0.14,11.84,"今週は、日本国天皇と日本にいたるまでディナーをした妻グロリアです。"]],"MP4/L.R. Gloria's Harp.mp4":[[0.34,2.255,"とても華やかです。"],[2.255,5.446,"うまくいく方法がわかりません。"],[5.446,10.34,"問題は思えないし、キーボードが見つかりません。"]],"MP4/L.R. Kurzweil.mp4":[[0.3,2.063,"シンセサイザーです。"],[2.063,10.875,"Ray Kurzweil は MIT 学生 に 長い間 前. 実は、AIのコースを一度取ったんです。"],[10.875,16.692,"しかし、私は私からやったよりも彼から多く学んだ感じを持っています。"],[16.692,22.861,"スピーチ認識と光学的文字認識と音楽合成に関する多くの研究を行っている。"],[22.861,26.034,"ですから、これは彼の製品の一つです。"],[26.034,29.03,"スティービー・ワンダーが多かった。"]],"MP4/L.R. Martha's Rubbing.mp4":[[0.85,11.783,"ええ、マルガレットは、イングランドの南西部、サラスベリー、またはどこかにあるエクセター近くのいくつかの大聖堂からそれを"],[11.783,12.983,"こす。"],[12.983,18.64,"それは彼女がいたよりも良い取引が大きいので、それはかなりの成果です。"]],"MP4/L.R. Mirrors.mp4":[[0.5,12.377,"誰もがホログラムに非常に感銘を受けていますが、鏡はフルカラーと高解像度であるため、すべての点でホログラムを空に打ち、"],[12.377,16.473,"実際の画像を生成し、書籍は異なりますか?"],[16.473,18.93,"それらはリアルタイムで?"],[18.93,21.797,"ああ、それは素晴らしいです。"],[21.797,26.302,"そして、鏡の作品は信じられないほど複雑です。"],[26.302,33.06,"QEDと呼ばれるDick Feynmanの素晴らしい本があります。"],[33.06,38.151,"そして、本の中心的なテーマは、鏡の働き方について説明しています。"],[38.151,47.06,"そして、彼は最終的に、その量子電気力学の良好な取引を理解するために、貧しい読者、不視に働くことを説明するために。"]],"MP4/L.R. Remote Manipulator.mp4":[[1.97,5.632,"私の趣味の1つは、リモート操作器の設計です。"],[5.632,14.786,"これは、あなたがこれらの腕の1つで行うものは、他の1つによって映し出される可能性のある遠隔操作器のモデルです。"],[14.786,17.449,"各ジョイントは同じことをします。"],[17.449,27.27,"そして、これらは、あなたがちょうどあなたが電気通信を持つことができる権利ワイヤーまたは他のとここにパイプを持っている必"],[27.27,31.93,"要があるので、離れて素晴らしい距離であることができます。"],[31.97,41.18,"これらについて特別である唯一のことは、ワイヤが実際にジョイントに接続していないことですが、"],[41.18,53.051,"彼らはすべてのこれらのプーリーを介して、ジョイントを介して巻き上げられ、彼らは一種の冗長コードで配線されているので、"],[53.051,58.168,"6本のワイヤが壊れると、アームは完全に機能します。"],[58.168,66.56,"そのため、少なくともいくつかの種類の物事に免疫がある機械的な物事を作るの一種です。"],[66.56,69.801,"ダメージや誤りを抱える必要があります。"],[69.801,77.648,"産業用人が使用するロボットの種類の問題は、キットと呼ばれるエンジニアリング哲学の一種であり、"],[77.648,84.472,"スペースプログラムのシンプルで頑固なエンジニア、そして他の場所でのエンジニアは、"],[84.472,89.589,"常に何かを行うための最も簡単な方法を見つけようとしています。"],[89.589,95.56,"そして、それが少ない部品を持っているので、より信頼性が高いと思います。"],[95.56,100.547,"しかし、実際には長い実行では、各部分があまりにも多く重要であるので、"],[100.547,106.56,"それがあまりにも多くの練習されていない別の方向であるので、それは信頼性が低いです。"],[106.56,117.57,"しかし、複雑で頑丈で、コンピュータの年齢でやるべきことは、より多くの人が理解してみたいです。"]],"MP4/L.R. Snarc.mp4":[[1.07,8.07,"1949年頃は、強靭でランダムに繋がるニューラルネットだった学習機の設計を始めました。"],[8.07,22.07,"1951年の夏に建てられ、グランドピアノの大きさの巨大な機械で、その40人でした。"],[23.07,28.07,"これはHebb Synapseのニューロンで、それを呼び出すかもしれないと思います。"],[28.07,31.499,"この事で入力や出力が見つかりません。"],[31.499,36.07,"ああはい、それは底で11ピンのプラグを得ました。"],[36.07,46.45,"そして、これはあなたがパルスを入れるようなシナプスの一種であり、それは特定の確率で出力を出すかもしれません。"],[46.45,51.572,"ここにこのボリュームコントロールノブは確率に影響を与えます。"],[51.572,53.45,"0.1から0.99へ。"],[53.45,62.73,"そして、あなたはこれらのうちに大きなマシンを作るので、あなたは刺激に入れ、応答が出てきながら少し後に、"],[62.73,69.73,"これらのコネクションのさまざまな関係を乗り越え、両手をつなぎ、仲間をつなぎ合わせる。"],[69.73,75.73,"そして、自分が何をしたのが好きなら、報酬ボタンを押しました。"]],"MP4/Mind.mp4":[],"MP4/MirrorSpin.mp4":[],"MP4/old Title Movie.mp4":[],"MP4/Society.mp4":[],"MP4/T.L.  12 DOF Manipulator.mp4":[[0.56,13.426,"それは物事の周りに到達し、それらを得ることができるように、私は基本的に3または4本の肘を持つ腕で構築された自由操向器の"],[13.426,17.788,"12度です、そして方法に障害があります。"],[17.788,30.0,"コンピュータによって制御されたこともありますが、この場合、この画像で見られない手の小さなモデルで制御しています。"]],"MP4/Time Line- Harvard Student.mp4":[[0.62,1.922,"はい、空間でした。"],[1.922,6.26,"素晴らしい建物、古い建物の1つにこの巨大な地下室がありました"],[6.26,10.185,"ハーバードで心理学者に住んでいた。"],[10.185,13.88,"そして1つの端で学生と装置でした"],[13.88,18.644,"彼の行動研究のためにスキンナーが開発されました。"],[18.644,21.82,"そしてもう一方の端で、ほとんどは"],[21.82,26.508,"人間が聴覚の感覚で働いていた生理学的な音響。"],[26.508,27.36,"男がいた"],[27.36,35.12,"スティーブンスという名前, 主観的な印象を測定していた人, どのように大声は、"],[35.12,36.32,"音が見える。"],[36.32,40.08,"そして、彼は、それが論理学ではなく、立方根法だったと結論付けた"],[40.08,42.874,"多くの人が合意した法律。"],[42.874,46.6,"最後の20年は聞いたことはない。"],[46.6,52.36,"その後、真ん中に、これらの若い人たち、ジョージ・ミラーとジョー・リクリダーと"],[52.36,59.84,"ウォルター・ローゼンブリス、後年多くのことをやっていたすべての人。"],[59.84,63.24,"これらは若いアシスタントでした"],[63.24,70.08,"脳の理論とサイバーネティックスとより現代的なインターフェースに取り組む教授"],[70.08,72.221,"シンボル処理アイデア。"],[72.221,74.361,"素晴らしい機会でした。"],[74.361,77.28,"途中に一種のエリアがありました"],[77.28,85.99,"これらの3つの学校の大学院生が、その理由から、受胎的な四角形を持つだろう"],[85.99,88.755,"彼らは完全に異なる教義を持っていた。"],[88.755,93.67,"そして、それはエヴァンゲリストの宗教的な人々を試してみたいでした"],[93.67,96.19,"聖書が正しいと判断する。"]],"MP4/Title Movie.mp4":[]};
+
+(() => {
+  const cueMap = window.SOCIETY_JA_SUBTITLES || {};
+
+  function normalizeSrc(src) {
+    try {
+      const url = new URL(src, window.location.href);
+      const mp4 = decodeURIComponent(url.pathname.split('/MP4/').pop() || '');
+      return mp4 ? `MP4/${mp4}` : src;
+    } catch {
+      return src;
+    }
+  }
+
+  function findCue(cues, time) {
+    let lo = 0;
+    let hi = cues.length - 1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      const cue = cues[mid];
+      if (time < cue[0]) hi = mid - 1;
+      else if (time > cue[1]) lo = mid + 1;
+      else return cue[2];
+    }
+    return "";
+  }
+
+  document.querySelectorAll("video").forEach((video) => {
+    const key = normalizeSrc(video.getAttribute("src") || video.currentSrc || "");
+    const cues = cueMap[key] || [];
+    const shell = document.createElement("div");
+    shell.className = "video-shell";
+    const overlay = document.createElement("div");
+    overlay.className = "subtitle-overlay";
+
+    video.parentNode.insertBefore(shell, video);
+    shell.appendChild(video);
+    shell.appendChild(overlay);
+
+    for (const track of video.textTracks || []) track.mode = "disabled";
+
+    function updateSubtitle() {
+      const text = findCue(cues, video.currentTime);
+      overlay.textContent = text;
+      overlay.style.display = text ? "block" : "none";
+    }
+
+    video.addEventListener("timeupdate", updateSubtitle);
+    video.addEventListener("seeked", updateSubtitle);
+    video.addEventListener("play", updateSubtitle);
+    video.addEventListener("pause", updateSubtitle);
+    video.addEventListener("ended", () => {
+      overlay.textContent = "";
+      overlay.style.display = "none";
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

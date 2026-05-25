@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.430 --> 00:00:29.060
+Scott Falman wrote a master's thesis very much about this sort of problem. Suppose that you wanted to build this structure. We have a robot with one hand. That was nice because even after you understand that you have to start at the bottom, if you build it the obvious way, it won't work. And so Scott wrote a program that planned ahead and considered many different possibilities.
+
+00:00:29.060 --> 00:00:50.060
+And it did finally solve that one by doing this. Oops. Couldn't do that. It would do that and then it would put this one here and then it would put this one here. And then it would take this out. We were very proud of that.
+
+00:00:50.060 --> 00:00:53.060
+But never did anything else that I know of.

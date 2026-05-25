@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:01.070 --> 00:00:08.070
+About 1949, I started designing a learning machine, which was a randomly connected neural net with reinforcement.
+
+00:00:08.070 --> 00:00:22.070
+It got built in the summer of 1951, and it was a huge machine about the size of a grand piano, and it had 40 of these.
+
+00:00:23.070 --> 00:00:28.070
+This is a Hebb Synapse neuron, I think you might call it.
+
+00:00:28.070 --> 00:00:36.070
+I can't find the inputs and outputs on this thing. Oh yes, it's got an 11-pin plug at the bottom.
+
+00:00:36.070 --> 00:00:46.450
+And this is the kind of synapse you put a pulse in, and it might come out the output with a certain probability.
+
+00:00:46.450 --> 00:00:53.450
+And this volume control knob here affects the probability. It goes from 0.1 to 0.99.
+
+00:00:53.450 --> 00:01:02.730
+And so you make a big machine out of these, and you put in a stimulus, and after a little while a response comes out,
+
+00:01:02.730 --> 00:01:09.730
+having gone through various of these connections, and there was a bunch of hands and oars to connect them together.
+
+00:01:09.730 --> 00:01:15.730
+And then if you liked what it did, you pressed the reward button.

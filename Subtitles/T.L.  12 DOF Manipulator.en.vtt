@@ -1,0 +1,4 @@
+WEBVTT
+
+00:00:00.560 --> 00:00:30.000
+This is a 12 degree of freedom manipulator that I built with basically an arm with three or four elbows so that it can reach around things and get them, and if there's an obstacle in the way. Sometimes it was controlled by computer, but in this case I'm controlling it by a little miniature model of the hand that you can't see in this picture very well.

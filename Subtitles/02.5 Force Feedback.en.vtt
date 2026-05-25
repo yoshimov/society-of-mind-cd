@@ -1,0 +1,7 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:26.500
+In this case, the hand has very sensitive force detectors in its wrist, and so when the stick hits the bearing a little to the side, the machine realizes that it's off-center and it sends a signal to the table which has motors in it that rotate the screw until it fits in the hole.
+
+00:00:26.500 --> 00:00:40.500
+It's very important to have either this kind of feedback or some sort of compliance flexibility in the arm or else things will just jam like if you pull a drawer out too far and push it.
